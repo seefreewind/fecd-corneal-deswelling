@@ -1,5 +1,7 @@
 # FECD corneal deswelling
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386688.svg)](https://doi.org/10.5281/zenodo.25386688)
+
 Code and research data for *What limits corneal deswelling in Fuchs endothelial corneal dystrophy? A multiphasic analysis of stromal transport and endothelial fluid regulation*.
 
 Authors: Yu Zhang, Yimeng Li, Shuting Wu, and Jieling Chen.
@@ -52,3 +54,5 @@ The original frozen prior and numerical JSON/NPZ files are byte-preserved; `SOUR
 ## License and citation
 
 All original code and research data in this repository are licensed **CC BY 4.0**, as specified in `LICENSE`. Attribution is required. Literature citations identify third-party sources and do not relicense their articles. See `CITATION.cff` and the DOI-linked Zenodo archive associated with this release.
+
+Version 1.0.0 archive: [10.5281/zenodo.25386688](https://doi.org/10.5281/zenodo.25386688). All versions: [10.5281/zenodo.25386687](https://doi.org/10.5281/zenodo.25386687). The v1.0.0 tag preserves the exact Zenodo snapshot; later citation-only changes on `main` do not alter that snapshot.
