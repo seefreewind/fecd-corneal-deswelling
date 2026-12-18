@@ -1,0 +1,7 @@
+{
+  "F2019_nonempty": true,
+  "all_three_control_regimes_present": true,
+  "sobol_nested_mean_lt_0015": false,
+  "hypoxic_mass_below_1e10m": true,
+  "baseline_offset_constructed": true
+}

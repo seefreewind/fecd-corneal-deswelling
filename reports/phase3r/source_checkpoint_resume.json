@@ -1,0 +1,9 @@
+{
+  "reason": "Historical eight repeats finished; reuse released CPU capacity",
+  "completed_case_checkpoints_preserved": 3165,
+  "all_checkpoints_valid_json": true,
+  "completed_repeat_files_preserved": true,
+  "previous_workers": 4,
+  "resumed_workers": 8,
+  "timestamp": 1797561777.1662521
+}

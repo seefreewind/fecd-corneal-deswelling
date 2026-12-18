@@ -1,0 +1,40 @@
+{
+  "title": "FECD corneal deswelling: multiphasic transport and endothelial fluid regulation \u2014 code and research data",
+  "upload_type": "software",
+  "description": "Reproducible one-dimensional corneal transport model, immutable physical priors, archived forward simulations, sensitivity and identifiability analyses, and figure/table source data. Clinical comparisons use verified published summary statistics; no patient-level data or digitized clinical curves are included. Observational comparisons do not establish causal treatment effects.",
+  "creators": [
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    },
+    {
+      "name": "Li, Yimeng",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Wu, Shuting",
+      "affiliation": "Wenzhou Medical University"
+    },
+    {
+      "name": "Chen, Jieling",
+      "affiliation": "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "cornea",
+    "Fuchs endothelial corneal dystrophy",
+    "finite volume method",
+    "poroelasticity",
+    "identifiability",
+    "Sobol sensitivity"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/seefreewind/fecd-corneal-deswelling",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

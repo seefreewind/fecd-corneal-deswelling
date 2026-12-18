@@ -1,0 +1,118 @@
+{
+  "design": "C",
+  "parameter": "gP",
+  "rows": [
+    {
+      "fixed_value": 0.1,
+      "chi2": 34.01612275116011,
+      "optimized_theta": [
+        0.1,
+        0.16201141160615395,
+        0.4412453740458856
+      ],
+      "success": true,
+      "optimality": 0.0008111927575200467,
+      "nfev": 13,
+      "message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "fixed_value": 0.25,
+      "chi2": 31.84136769272378,
+      "optimized_theta": [
+        0.25,
+        0.12320957276312336,
+        0.636616846732
+      ],
+      "success": true,
+      "optimality": 0.00019434741810810252,
+      "nfev": 8,
+      "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+    },
+    {
+      "fixed_value": 0.4,
+      "chi2": 29.365854093572445,
+      "optimized_theta": [
+        0.4,
+        0.10938445659559543,
+        0.808301304898847
+      ],
+      "success": true,
+      "optimality": 0.0008795545907676488,
+      "nfev": 8,
+      "message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "fixed_value": 0.55,
+      "chi2": 26.400298705540713,
+      "optimized_theta": [
+        0.55,
+        0.10759770846795828,
+        0.9676007208449267
+      ],
+      "success": true,
+      "optimality": 0.002464742635779825,
+      "nfev": 8,
+      "message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "fixed_value": 0.6,
+      "chi2": 25.183316294552384,
+      "optimized_theta": [
+        0.6,
+        0.1109222707777713,
+        1.0196606664469203
+      ],
+      "success": true,
+      "optimality": 0.013916012237857295,
+      "nfev": 9,
+      "message": "`ftol` termination condition is satisfied."
+    },
+    {
+      "fixed_value": 0.7,
+      "chi2": 0.055529430586592085,
+      "optimized_theta": [
+        0.7,
+        0.5824810711937224,
+        1.1327237954290867
+      ],
+      "success": true,
+      "optimality": 5.0063500303026316e-06,
+      "nfev": 12,
+      "message": "`gtol` termination condition is satisfied."
+    },
+    {
+      "fixed_value": 0.85,
+      "chi2": 0.5773248975601947,
+      "optimized_theta": [
+        0.85,
+        0.348598256651596,
+        1.3132460214694148
+      ],
+      "success": true,
+      "optimality": 3.7712733414144135e-05,
+      "nfev": 7,
+      "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+    },
+    {
+      "fixed_value": 1.0,
+      "chi2": 1.8184768258763362,
+      "optimized_theta": [
+        1.0,
+        0.243662381041862,
+        1.4749352454413378
+      ],
+      "success": true,
+      "optimality": 0.00023772488836295544,
+      "nfev": 9,
+      "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+    }
+  ],
+  "LR95_cutoff": 3.841459,
+  "grid_supported_CI": [
+    0.7,
+    1.0
+  ],
+  "lower_censored": false,
+  "upper_censored": true,
+  "CI_interpretation": "Grid-supported interval, endpoints censored when cutoff not crossed; no claim of an unbounded structural ridge from a finite grid."
+}

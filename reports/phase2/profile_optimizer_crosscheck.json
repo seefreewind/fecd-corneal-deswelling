@@ -1,0 +1,82 @@
+[
+  {
+    "design": "A",
+    "parameter": "gP",
+    "rows": [
+      {
+        "fixed_value": 0.85,
+        "chi2": 0.07895855888849738,
+        "optimized_theta": [
+          0.85,
+          0.3445423053202739,
+          1.3131885895564015
+        ],
+        "success": true,
+        "optimality": 6.536876023633806e-08,
+        "nfev": 9,
+        "message": "`gtol` termination condition is satisfied."
+      },
+      {
+        "fixed_value": 0.25,
+        "chi2": 17.430150468073514,
+        "optimized_theta": [
+          0.25,
+          0.10668708771755482,
+          0.642070041830448
+        ],
+        "success": true,
+        "optimality": 0.0001706264354918581,
+        "nfev": 8,
+        "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+      }
+    ],
+    "LR95_cutoff": 3.841459,
+    "grid_supported_CI": [
+      0.85,
+      0.85
+    ],
+    "lower_censored": true,
+    "upper_censored": false,
+    "CI_interpretation": "Grid-supported interval, endpoints censored when cutoff not crossed; no claim of an unbounded structural ridge from a finite grid."
+  },
+  {
+    "design": "A",
+    "parameter": "gk",
+    "rows": [
+      {
+        "fixed_value": 1.6,
+        "chi2": 0.0010024319504009448,
+        "optimized_theta": [
+          0.5267161844757848,
+          1.6,
+          0.8965105247910851
+        ],
+        "success": true,
+        "optimality": 3.595514280931671e-08,
+        "nfev": 6,
+        "message": "`gtol` termination condition is satisfied."
+      },
+      {
+        "fixed_value": 0.1,
+        "chi2": 7.890518224574255,
+        "optimized_theta": [
+          0.9999999999999973,
+          0.1,
+          1.4185792400059043
+        ],
+        "success": true,
+        "optimality": 1.0843358389199954e-06,
+        "nfev": 12,
+        "message": "`gtol` termination condition is satisfied."
+      }
+    ],
+    "LR95_cutoff": 3.841459,
+    "grid_supported_CI": [
+      1.6,
+      1.6
+    ],
+    "lower_censored": true,
+    "upper_censored": false,
+    "CI_interpretation": "Grid-supported interval, endpoints censored when cutoff not crossed; no claim of an unbounded structural ridge from a finite grid."
+  }
+]

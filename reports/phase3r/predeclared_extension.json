@@ -1,0 +1,20 @@
+{
+  "N_sequence": [
+    512,
+    1024
+  ],
+  "stop_rule": "first nested comparison with both indices <.015; preserve original N256 failure",
+  "seeds": [
+    20261217,
+    20261218,
+    20261219,
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224
+  ],
+  "distribution_and_estimator": "unchanged Gate3",
+  "Phase4": false,
+  "human_stoploss": "N512 first; N1024 only when nested mean max change >=0.015; retain old completed calculations. Final source-protocol batch independently labelled."
+}

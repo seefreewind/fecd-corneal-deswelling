@@ -1,0 +1,14 @@
+{
+  "pytest_passed": true,
+  "ruff_pass": true,
+  "prior_sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511",
+  "Phase3_authorized": false,
+  "python": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pytest": "9.2.0",
+    "ruff": "0.17.7",
+    "matplotlib": "3.11.2"
+  }
+}

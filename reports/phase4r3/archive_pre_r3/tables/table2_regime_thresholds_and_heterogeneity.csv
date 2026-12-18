@@ -1,0 +1,54 @@
+Metric,Scenario,Value,Evidence
+D1 eta=0.35,"gP=0.2,gA=0.6",3.0161771798848718,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.2,gA=0.6",6.259053101353542,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.2,gA=0.6",11.94887144987042,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.2,gA=1.0",2.9670472382589774,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.2,gA=1.0",6.195840104320537,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.2,gA=1.0",11.939124305647235,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.2,gA=1.5",2.9373142412856943,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.2,gA=1.5",6.1346951829867225,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.2,gA=1.5",11.866747414820374,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.4,gA=0.6",2.4820583829168825,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.4,gA=0.6",5.179706020732655,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.4,gA=0.6",9.812358020957578,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.4,gA=1.0",2.4773668255783723,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.4,gA=1.0",5.117302817584607,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.4,gA=1.0",9.7538242830529,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.4,gA=1.5",2.4771268872962375,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.4,gA=1.5",5.078141695759393,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.4,gA=1.5",9.694715586112864,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.6,gA=0.6",2.1941100488394683,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.6,gA=0.6",4.499820470781126,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.6,gA=0.6",8.607697331907895,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.6,gA=1.0",2.2168301116705327,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.6,gA=1.0",4.479917196240068,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.6,gA=1.0",8.559270966612418,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.6,gA=1.5",2.2333487940567514,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.6,gA=1.5",4.472884424917328,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.6,gA=1.5",8.527246064473706,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.8,gA=0.6",2.0150934982855038,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.8,gA=0.6",4.0387376074765715,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.8,gA=0.6",7.762750101451392,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.8,gA=1.0",2.0548741702575946,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.8,gA=1.0",4.060585512684578,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.8,gA=1.0",7.751019204892787,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=0.8,gA=1.5",2.0817534329639837,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=0.8,gA=1.5",4.080144959362913,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=0.8,gA=1.5",7.75174197407915,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=1.0,gA=0.6",3.709528703625089,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=1.0,gA=0.6",7.117183388853738,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=1.0,gA=1.0",1.943057883468076,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=1.0,gA=1.0",3.765066767256269,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=1.0,gA=1.0",7.1524822465803295,"Exact operator roots, conditional"
+D1 eta=0.35,"gP=1.0,gA=1.5",1.9771531740511212,"Exact operator roots, conditional"
+D1 eta=0.5,"gP=1.0,gA=1.5",3.8049808021819054,"Exact operator roots, conditional"
+D1 eta=0.65,"gP=1.0,gA=1.5",7.186153860141949,"Exact operator roots, conditional"
+rho_b=1.0,Posterior nighttime fraction,0.5841604062007842,Dry-coordinate integration
+rho_b=1.5,Posterior nighttime fraction,0.6767504109734463,Dry-coordinate integration
+rho_b=2.0,Posterior nighttime fraction,0.7353360887332968,Dry-coordinate integration
+rho_b=3.0,Posterior nighttime fraction,0.8053709491773051,Dry-coordinate integration
+Persistent open pressure threshold,DeltaC=2.0mOsm,0.21213423775905063,BRACKETED
+Persistent open pressure threshold,DeltaC=4.0mOsm,0.0931317943323275,BRACKETED
+Persistent open pressure threshold,DeltaC=6.0mOsm,,NO_ROOT_0_TO_1
+Persistent open pressure threshold,DeltaC=8.0mOsm,,NO_ROOT_0_TO_1
+Morning threshold,M1,0.31742328841598266,Archived numerical root from m1_boundary.json

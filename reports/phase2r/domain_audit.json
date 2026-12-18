@@ -1,0 +1,2705 @@
+{
+  "cases": [
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.00018626451,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200048.84004884004,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200006.103515625,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203174.60298538208,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203125.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 246690.23052546446,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 225000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 348621.184095765,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 270710.67811865476,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 514333.6793195135,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 318920.7115002721,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 688633.6729317782,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 341421.3562373095,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 772502.3958872575,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0006519258,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700170.9401709401,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700021.3623046875,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 711111.1104488373,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 710937.5,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 863415.8068391256,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 787500.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1220174.1443351775,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 947487.3734152917,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1800167.8776182975,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1116222.4902509523,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2410217.855261224,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1194974.7468305833,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2703758.3856054014,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0013969839,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500366.3003663004,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500045.7763671875,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523809.5223903656,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523437.5,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1850176.7289409833,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1687500.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2614658.8807182377,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2030330.0858899108,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 3857502.5948963515,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2391905.3362520407,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5164752.546988337,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2560660.1717798216,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5793767.9691544315,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.00018626451,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200048.84004884004,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200006.103515625,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203174.60298538208,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203125.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 246690.23052546446,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 225000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 348621.184095765,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 270710.67811865476,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 514333.6793195135,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 318920.7115002721,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 688633.6729317782,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 341421.3562373095,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 772502.3958872575,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0006519258,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700170.9401709401,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700021.3623046875,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 711111.1104488373,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 710937.5,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 863415.8068391256,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 787500.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1220174.1443351775,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 947487.3734152917,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1800167.8776182975,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1116222.4902509523,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2410217.855261224,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1194974.7468305833,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2703758.3856054014,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0013969839,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500366.3003663004,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500045.7763671875,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523809.5223903656,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523437.5,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1850176.7289409833,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1687500.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2614658.8807182377,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2030330.0858899108,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 3857502.5948963515,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2391905.3362520407,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5164752.546988337,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2560660.1717798216,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5793767.9691544315,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.00018626451,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200048.84004884004,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200006.103515625,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203174.60298538208,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203125.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 246690.23052546446,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 225000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 348621.184095765,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 270710.67811865476,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 514333.6793195135,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 318920.7115002721,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 688633.6729317782,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 341421.3562373095,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 772502.3958872575,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0006519258,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700170.9401709401,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700021.3623046875,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 711111.1104488373,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 710937.5,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 863415.8068391256,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 787500.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1220174.1443351775,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 947487.3734152917,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1800167.8776182975,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1116222.4902509523,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2410217.855261224,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1194974.7468305833,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2703758.3856054014,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0013969839,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500366.3003663004,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500045.7763671875,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523809.5223903656,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523437.5,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1850176.7289409833,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1687500.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2614658.8807182377,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2030330.0858899108,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 3857502.5948963515,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2391905.3362520407,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5164752.546988337,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2560660.1717798216,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5793767.9691544315,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.00018626451,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200048.84004884004,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200006.103515625,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203174.60298538208,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203125.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 246690.23052546446,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 225000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 348621.184095765,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 270710.67811865476,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 514333.6793195135,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 318920.7115002721,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 688633.6729317782,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 341421.3562373095,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 772502.3958872575,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0006519258,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700170.9401709401,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700021.3623046875,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 711111.1104488373,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 710937.5,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 863415.8068391256,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 787500.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1220174.1443351775,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 947487.3734152917,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1800167.8776182975,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1116222.4902509523,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2410217.855261224,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1194974.7468305833,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2703758.3856054014,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0013969839,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500366.3003663004,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500045.7763671875,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523809.5223903656,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523437.5,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1850176.7289409833,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1687500.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2614658.8807182377,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2030330.0858899108,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 3857502.5948963515,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2391905.3362520407,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5164752.546988337,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2560660.1717798216,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5793767.9691544315,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.00018626451,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200048.84004884004,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200006.103515625,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203174.60298538208,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 203125.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 246690.23052546446,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 225000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 348621.184095765,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 270710.67811865476,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 514333.6793195135,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 318920.7115002721,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 688633.6729317782,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 341421.3562373095,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 772502.3958872575,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0006519258,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700170.9401709401,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700021.3623046875,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 711111.1104488373,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 710937.5,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 863415.8068391256,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 787500.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1220174.1443351775,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 947487.3734152917,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1800167.8776182975,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1116222.4902509523,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2410217.855261224,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1194974.7468305833,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2703758.3856054014,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0013969839,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500366.3003663004,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500045.7763671875,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523809.5223903656,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1523437.5,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1850176.7289409833,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1687500.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2614658.8807182377,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2030330.0858899108,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 3857502.5948963515,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2391905.3362520407,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5164752.546988337,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 2560660.1717798216,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 5793767.9691544315,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0000001819,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0000006367,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0000013642,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.05
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0000001819,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0000006367,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0000013642,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.15
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0000001819,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0000006367,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0000013642,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 0.5
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0000001819,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0000006367,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0000013642,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "FAILED_DOMAIN",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 1.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0000001819,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 200000.0,
+      "approx_bound_exceeded": false,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0000006367,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 700000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0000013642,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    },
+    {
+      "status": "PASS",
+      "peak_u_Pa": 1500000.0,
+      "approx_bound_exceeded": true,
+      "gk": 2.0
+    }
+  ],
+  "caution": "Boundary dry condition is q-dependent; no equivalence between approximate zero-flux bound and discrete interface failure is assumed. Surface inverse failure does not prove interior B=0."
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "H_max_m": 0.0005966693841122079,
+    "overnight8h_m": 5.9080457427008906e-05,
+    "thinning4h_m": 5.55972026393324e-05,
+    "delta_w_morning": -0.052802636375621326,
+    "posterior_night_fraction": 0.5841604062007842,
+    "inputs": {
+      "rho_b": 1.0
+    }
+  },
+  {
+    "H_max_m": 0.0005985820696965794,
+    "overnight8h_m": 5.901689114692411e-05,
+    "thinning4h_m": 5.534293461380974e-05,
+    "delta_w_morning": 0.16112888941401415,
+    "posterior_night_fraction": 0.6767504109734463,
+    "inputs": {
+      "rho_b": 1.5
+    }
+  },
+  {
+    "H_max_m": 0.0006027216224934799,
+    "overnight8h_m": 6.144603299366156e-05,
+    "thinning4h_m": 5.691379155098157e-05,
+    "delta_w_morning": 0.3114897803640755,
+    "posterior_night_fraction": 0.7353360887332968,
+    "inputs": {
+      "rho_b": 2.0
+    }
+  },
+  {
+    "H_max_m": 0.0006130413579093112,
+    "overnight8h_m": 6.854056856047644e-05,
+    "thinning4h_m": 6.125309542750546e-05,
+    "delta_w_morning": 0.5457866855051043,
+    "posterior_night_fraction": 0.8053709491773051,
+    "inputs": {
+      "rho_b": 3.0
+    }
+  }
+]

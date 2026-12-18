@@ -1,0 +1,75 @@
+{
+  "thin": {
+    "parameters": [
+      0.6824225797617174,
+      0.9131834308495708,
+      3.0593929443795895,
+      2.0
+    ],
+    "Hmax_m": 0.0005886808964767478,
+    "night_m": 2.4340709056452198e-05,
+    "S0_60_m": 1.0700307528072875e-05,
+    "treatments": {
+      "S1": {
+        "status": "PASS",
+        "extra60_m": 2.932252629782631e-06,
+        "extra120_m": 1.6336826479680091e-06,
+        "extra240_m": 4.882664028680673e-07,
+        "extra_peak_m": 3.5312898639464074e-06,
+        "extra_peak_time_s": 2160.0,
+        "rebound_60to240_m": 2.443986226914564e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.4907779871675686e-19
+      },
+      "S2": {
+        "status": "PASS",
+        "extra60_m": 7.888844687574826e-06,
+        "extra120_m": 4.416506324255234e-06,
+        "extra240_m": 1.3139372105525115e-06,
+        "extra_peak_m": 8.25678362351243e-06,
+        "extra_peak_time_s": 3240.0,
+        "rebound_60to240_m": 6.5749074770223145e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.5924219408380846e-19
+      }
+    }
+  },
+  "thick": {
+    "parameters": [
+      0.6197673221404374,
+      0.9131834308495708,
+      3.0593929443795895,
+      2.0
+    ],
+    "Hmax_m": 0.0005996807798393337,
+    "night_m": 2.5812383356617124e-05,
+    "S0_60_m": 1.0816861137486378e-05,
+    "treatments": {
+      "S1": {
+        "status": "PASS",
+        "extra60_m": 3.000940414546547e-06,
+        "extra120_m": 1.736944493390194e-06,
+        "extra240_m": 5.592705648457211e-07,
+        "extra_peak_m": 3.567136033350059e-06,
+        "extra_peak_time_s": 2160.0,
+        "rebound_60to240_m": 2.441669849700826e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.3213713977167085e-19
+      },
+      "S2": {
+        "status": "PASS",
+        "extra60_m": 8.030325469041708e-06,
+        "extra120_m": 4.667256164152039e-06,
+        "extra240_m": 1.49540751952931e-06,
+        "extra_peak_m": 8.37818973802723e-06,
+        "extra_peak_time_s": 3240.0,
+        "rebound_60to240_m": 6.534917949512398e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.3891340334970526e-19
+      }
+    }
+  },
+  "baseline_offset_um": 10.999883362585914,
+  "natural60_difference_um": 0.11655360941350332,
+  "interpretation": "Synthetic nonrandom baseline scenario, not causal decomposition of observed 13 vs7"
+}

@@ -1,0 +1,387 @@
+{
+  "schema_version": "0.1",
+  "studies": [
+    {
+      "id": "wacker2016",
+      "source_citation": "Wacker et al. 2016 IOVS 57:5060–5065; https://doi.org/10.1167/iovs.16-20205",
+      "design": "induced edema observational recovery",
+      "driver": "low-oxygen contact lens; lactate osmotic load",
+      "curve_status": "PENDING_DIGITIZATION",
+      "local_csv": null,
+      "metrics": {
+        "normal_prph": {
+          "value": 49,
+          "unit": "%/h",
+          "range_or_uncertainty": {
+            "95% CI": [
+              41,
+              57
+            ]
+          },
+          "source_citation": "Wacker et al. 2016 IOVS 57:5060–5065; https://doi.org/10.1167/iovs.16-20205",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "advanced_fecd_prph": {
+          "value": 37,
+          "unit": "%/h",
+          "range_or_uncertainty": {
+            "95% CI": [
+              29,
+              43
+            ]
+          },
+          "source_citation": "Wacker et al. 2016 IOVS 57:5060–5065; https://doi.org/10.1167/iovs.16-20205",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "anterior_backscatter_model_r2": {
+          "value": 0.44,
+          "unit": "1",
+          "range_or_uncertainty": "multivariable model; uncertainty unavailable",
+          "source_citation": "Wacker et al. 2016 IOVS 57:5060–5065; https://doi.org/10.1167/iovs.16-20205",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        }
+      },
+      "limitations": [
+        "PRPH=100*(1-exp(-k*1h)); do not interpret PRPH as a linear hourly thickness loss.",
+        "R2 describes the multivariable model, not a demonstrated causal effect or necessarily a univariate correlation.",
+        "Summary verified from indexed abstract; full methods require verification."
+      ],
+      "local_pdf_status": "PROVIDED_IDENTITY_VERIFIED",
+      "protocol_audit": "Full text parsed with MinerU flash; page/table visual checks for ambiguous symbols; no clinical curve digitization.",
+      "source_file": "papers/wacker2016.pdf",
+      "parsed_markdown": "papers_md/clinical/5-P27661858_2285124.md",
+      "pdf_sha256": "4bd514a84cc588733467778098e3ee608bb5c1113307d775b61ec45698fe6e33",
+      "verified_protocol": {
+        "contact_lens_exposure_h": 2,
+        "swelling_percent": 9,
+        "swelling_CI95_percent": [
+          9,
+          10
+        ],
+        "recovery_measurements": "every15min first hour, every30min through5h or recovery",
+        "source_locator": "p5060 abstract; Methods",
+        "PRPH_definition": "100*(1-exp(-k)), not100*k",
+        "lactate_clearance_time": "model sensitivity assumption, not measured in this paper"
+      }
+    },
+    {
+      "id": "fritz_wacker2019",
+      "source_citation": "Fritz et al. (Wacker senior author) 2019 AJO 207:351–355; https://doi.org/10.1016/j.ajo.2019.08.002",
+      "design": "prospective cohort",
+      "driver": "controlled overnight patching followed by awakening",
+      "curve_status": "PENDING_DIGITIZATION",
+      "local_csv": null,
+      "metrics": {
+        "four_hour_thinning_prediction_interval": {
+          "value": [
+            31,
+            58
+          ],
+          "unit": "um",
+          "range_or_uncertainty": "95% prediction interval; not CI of mean",
+          "source_citation": "Fritz et al. (Wacker senior author) 2019 AJO 207:351–355; https://doi.org/10.1016/j.ajo.2019.08.002",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "posterior_radius_change": {
+          "value": -0.2,
+          "unit": "mm",
+          "range_or_uncertainty": {
+            "95% CI": [
+              -0.27,
+              -0.14
+            ]
+          },
+          "source_citation": "Fritz et al. (Wacker senior author) 2019 AJO 207:351–355; https://doi.org/10.1016/j.ajo.2019.08.002",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "posterior_q_change": {
+          "value": -0.15,
+          "unit": "1",
+          "range_or_uncertainty": {
+            "95% CI": [
+              -0.23,
+              -0.07
+            ]
+          },
+          "source_citation": "Fritz et al. (Wacker senior author) 2019 AJO 207:351–355; https://doi.org/10.1016/j.ajo.2019.08.002",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        }
+      },
+      "limitations": [
+        "Advanced FECD surgical cohort; not a healthy target."
+      ],
+      "local_pdf_status": "PROVIDED_IDENTITY_VERIFIED",
+      "protocol_audit": "Full text parsed with MinerU flash; page/table visual checks for ambiguous symbols; no clinical curve digitization.",
+      "source_file": "papers/fritz2019.pdf",
+      "parsed_markdown": "papers_md/clinical/1-P31415734_2285126.md",
+      "pdf_sha256": "63c888c1457ead37f62944cf600b96c41626676f7315d023610df6717b7bb4db"
+    },
+    {
+      "id": "zander2021_edemas",
+      "source_citation": "Zander et al. 2021 Ophthalmology 128:1527–1533; https://doi.org/10.1016/j.ophtha.2021.04.015",
+      "design": "double-masked randomized placebo-controlled trial",
+      "driver": "two hyperosmolar instillations after awakening",
+      "curve_status": "PENDING_DIGITIZATION",
+      "local_csv": null,
+      "metrics": {
+        "treatment_one_hour_thickness_change": {
+          "value": -10.5,
+          "unit": "um",
+          "range_or_uncertainty": {
+            "95% CI": [
+              -12.8,
+              -8.2
+            ]
+          },
+          "source_citation": "Zander et al. 2021 Ophthalmology 128:1527–1533; https://doi.org/10.1016/j.ophtha.2021.04.015",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "placebo_one_hour_thickness_change": {
+          "value": -11.2,
+          "unit": "um",
+          "range_or_uncertainty": {
+            "95% CI": [
+              -13.6,
+              -8.9
+            ]
+          },
+          "source_citation": "Zander et al. 2021 Ophthalmology 128:1527–1533; https://doi.org/10.1016/j.ophtha.2021.04.015",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "between_arm_difference": {
+          "value": 0.7,
+          "unit": "um",
+          "range_or_uncertainty": {
+            "95% CI": [
+              -2,
+              3.5
+            ]
+          },
+          "source_citation": "Zander et al. 2021 Ophthalmology 128:1527–1533; https://doi.org/10.1016/j.ophtha.2021.04.015",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "between_arm_p": {
+          "value": 0.59,
+          "unit": "1",
+          "range_or_uncertainty": "reported P value",
+          "source_citation": "Zander et al. 2021 Ophthalmology 128:1527–1533; https://doi.org/10.1016/j.ophtha.2021.04.015",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        }
+      },
+      "limitations": [
+        "No statistically significant between-arm benefit; verify instillation timing in full methods."
+      ],
+      "local_pdf_status": "PROVIDED_IDENTITY_VERIFIED",
+      "protocol_audit": "Full text parsed with MinerU flash; page/table visual checks for ambiguous symbols; no clinical curve digitization.",
+      "concept_protocol_min": [
+        0,
+        30
+      ],
+      "source_file": "papers/zander2021.pdf",
+      "parsed_markdown": "papers_md/clinical/4-P33892048_2285129.md",
+      "pdf_sha256": "4ce1c49d004e2f101fc5a423f01057d805a012f69eb837a6a5ef55f7d3cb7a1a",
+      "verified_protocol": {
+        "dose_minutes": [
+          0,
+          30
+        ],
+        "dose_order": "after corresponding measurement",
+        "source_locator": "Preproof Methods lines125–133",
+        "measurement_minutes": [
+          0,
+          30,
+          60,
+          90,
+          120,
+          180,
+          240
+        ],
+        "nasolacrimal_occlusion": "a few seconds after instillation",
+        "drop_osmolality_mosm_kg": 1793,
+        "placebo_osmolality_mosm_kg": 317,
+        "drop_mass_mg_syringe": 67,
+        "drop_mass_mg_manufacturer": 43
+      }
+    },
+    {
+      "id": "cieplucha2026",
+      "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+      "design": "nonrandomized; as specified by user, full methods pending",
+      "driver": "five intensified hypertonic drops after awakening",
+      "curve_status": "PENDING_DIGITIZATION",
+      "local_csv": null,
+      "metrics": {
+        "overnight_stromal_thickening_median": {
+          "value": 21,
+          "unit": "um",
+          "range_or_uncertainty": "not supplied",
+          "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+          "verification_status": "CONFIRMED_FROM_SUMMARY",
+          "evidence_origin": "user-provided summary only"
+        },
+        "overnight_epithelial_thickening_median": {
+          "value": 2,
+          "unit": "um",
+          "range_or_uncertainty": "not supplied",
+          "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+          "verification_status": "CONFIRMED_FROM_SUMMARY",
+          "evidence_origin": "user-provided summary only"
+        },
+        "treated_60min_change": {
+          "value": -13,
+          "unit": "um",
+          "range_or_uncertainty": "not supplied",
+          "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+          "verification_status": "CONFIRMED_FROM_SUMMARY",
+          "evidence_origin": "user-provided summary only"
+        },
+        "untreated_60min_change": {
+          "value": -7,
+          "unit": "um",
+          "range_or_uncertainty": "not supplied",
+          "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+          "verification_status": "CONFIRMED_FROM_SUMMARY",
+          "evidence_origin": "user-provided summary only"
+        },
+        "treated_baseline_thickness": {
+          "value": 615,
+          "unit": "um",
+          "range_or_uncertainty": {
+            "IQR_um": 49,
+            "statistic": "admission median"
+          },
+          "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+          "verification_status": "CONFIRMED_FROM_SUMMARY",
+          "evidence_origin": "Gate3 user-supplied summary, not independently verified",
+          "original_pdf_verified": true
+        },
+        "untreated_baseline_thickness": {
+          "value": 626,
+          "unit": "um",
+          "range_or_uncertainty": {
+            "IQR_um": 43,
+            "statistic": "admission median"
+          },
+          "source_citation": "Cieplucha et al. Cornea 2026 45(11):1385–1391; https://doi.org/10.1097/ICO.0000000000004041; PMID 41199516",
+          "verification_status": "CONFIRMED_FROM_SUMMARY",
+          "evidence_origin": "Gate3 user-supplied summary, not independently verified",
+          "original_pdf_verified": true
+        }
+      },
+      "limitations": [
+        "NONRANDOMIZED: baseline thickness and visual acuity confounding; unadjusted contrast is not a causal treatment estimate.",
+        "Primary abstract unavailable on direct retrieval; numbers only confirmed against user summary, not independently verified.",
+        "Indexed sources disagree on first online date (2025 vs 2026); final 2026 issue metadata located; verify publisher record.",
+        "Full-text correction: 13vs7 is from overnight-swelling-matched groups (15/15), not an unmatched raw contrast. Admission615/626 is not morning Hmax. Prior Gate3 constructed morning baselines are counterfactual assumptions, not observed morning targets."
+      ],
+      "local_pdf_status": "PROVIDED_IDENTITY_VERIFIED",
+      "protocol_audit": "Full text parsed with MinerU flash; page/table visual checks for ambiguous symbols; no clinical curve digitization.",
+      "concept_protocol_min": [
+        0,
+        12,
+        24,
+        36,
+        48
+      ],
+      "source_file": "papers/cieplucha2026.pdf",
+      "parsed_markdown": "papers_md/clinical/2-P41199516_2285134.md",
+      "pdf_sha256": "7c5334e0d7c6db4f0baefa66f26becc32b2c72aa0e0e21ec5d9ed0c9814d5dac",
+      "verified_protocol": {
+        "dose_minutes": [
+          0,
+          5,
+          10,
+          15,
+          20
+        ],
+        "source_locator": "p1387 Group FECD-T; Fig2",
+        "measurement_minutes": [
+          0,
+          45,
+          60,
+          90
+        ],
+        "nonrandomized": true,
+        "primary_60min_analysis": "matched on overnight swelling, 15 eyes per group; LMM patient random intercept",
+        "admission_baseline": "626 (IQR43) untreated n29 vs615 (IQR49) treated n15; distinct from morning baseline",
+        "overnight_matched_total_um": {
+          "untreated": 22,
+          "treated": 22
+        },
+        "source_table": "p1388 Tables1–2",
+        "adjusted_LMM_60min_um": {
+          "estimate": -6.24,
+          "CI95": [
+            -9.58,
+            -2.9
+          ]
+        },
+        "residual_confounding": "matching does not establish randomized causal effect"
+      }
+    },
+    {
+      "id": "agrawal2024",
+      "source_citation": "Agrawal et al. 2024 MJAFI 80:522–527; https://doi.org/10.1016/j.mjafi.2022.06.014",
+      "design": "randomized open-label crossover; mixed bullous keratopathy and FECD",
+      "driver": "5% drops vs 6% ointment",
+      "curve_status": "PENDING_DIGITIZATION",
+      "local_csv": null,
+      "metrics": {
+        "drop_concentration": {
+          "value": 5,
+          "unit": "percent NaCl",
+          "range_or_uncertainty": "formulation basis to verify",
+          "source_citation": "Agrawal et al. 2024 MJAFI 80:522–527; https://doi.org/10.1016/j.mjafi.2022.06.014",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "ointment_concentration": {
+          "value": 6,
+          "unit": "percent NaCl",
+          "range_or_uncertainty": "formulation basis to verify",
+          "source_citation": "Agrawal et al. 2024 MJAFI 80:522–527; https://doi.org/10.1016/j.mjafi.2022.06.014",
+          "verification_status": "CONFIRMED_FROM_SUMMARY"
+        },
+        "two_hour_tear_osmolarity_difference": {
+          "value": null,
+          "unit": "mOsm/L",
+          "range_or_uncertainty": "numerical group contrast not in accessible abstract",
+          "source_citation": "Agrawal et al. 2024 MJAFI 80:522–527; https://doi.org/10.1016/j.mjafi.2022.06.014",
+          "verification_status": "NEEDS_PDF_VERIFICATION"
+        },
+        "lambda_clear_drops": {
+          "value": null,
+          "unit": "1/s",
+          "range_or_uncertainty": "cannot derive from one summary time point",
+          "source_citation": "Agrawal et al. 2024 MJAFI 80:522–527; https://doi.org/10.1016/j.mjafi.2022.06.014",
+          "verification_status": "NEEDS_PDF_VERIFICATION"
+        },
+        "lambda_clear_ointment": {
+          "value": null,
+          "unit": "1/s",
+          "range_or_uncertainty": "requires time curve and release model",
+          "source_citation": "Agrawal et al. 2024 MJAFI 80:522–527; https://doi.org/10.1016/j.mjafi.2022.06.014",
+          "verification_status": "NEEDS_PDF_VERIFICATION"
+        }
+      },
+      "limitations": [
+        "Abstract supports within-treatment osmolarity changes at 2h persisting to 6h; it does not supply a quantitative 2h retention difference.",
+        "Do not equate tear osmolarity significance with a clearance-rate estimate; mixed population limits FECD specificity."
+      ],
+      "local_pdf_status": "PROVIDED_IDENTITY_VERIFIED",
+      "protocol_audit": "Full text parsed with MinerU flash; page/table visual checks for ambiguous symbols; no clinical curve digitization.",
+      "source_file": "papers/agrawal2024.pdf",
+      "parsed_markdown": "papers_md/clinical/3-P39309585_2285136.md",
+      "pdf_sha256": "a4df3f528c0ccad9ef7a8b50c9c5cba69e3900d29c6237e21dfe4a29847dac93",
+      "verified_protocol": {
+        "QID_days": 7,
+        "washout_days": 7,
+        "assessment_h": [
+          2,
+          6
+        ],
+        "source_locator": "Methods, randomized crossover, 40eyes",
+        "lambda_clear": "not identifiable from sparse osmolarity measurements; retain null"
+      }
+    }
+  ]
+}

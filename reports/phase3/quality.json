@@ -1,0 +1,117 @@
+{
+  "prior_sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511",
+  "pytest_pass": false,
+  "ruff_pass": true,
+  "visual_QA": {
+    "all_five_figures_visually_reviewed": true,
+    "text_overlap_or_cropping_observed": false,
+    "palette": "Okabe-Ito, cividis sequential heatmaps",
+    "limitations": "Sobol first-order precision failure visibly labelled; clinical reference exponentials are not digitized observations; timing residual not unique self-choking attribution",
+    "figure_files": [
+      {
+        "stem": "fig1_model_and_validation",
+        "png_pixels": [
+          3527,
+          2044
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_svg_nonempty": true,
+        "svg_XML_valid": true
+      },
+      {
+        "stem": "fig2_internal_regimes_and_heterogeneity",
+        "png_pixels": [
+          3543,
+          2047
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_svg_nonempty": true,
+        "svg_XML_valid": true
+      },
+      {
+        "stem": "fig3_hypertonic_regime_and_paradox",
+        "png_pixels": [
+          3543,
+          1041
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_svg_nonempty": true,
+        "svg_XML_valid": true
+      },
+      {
+        "stem": "fig4_clinical_cohort_mapping",
+        "png_pixels": [
+          3543,
+          1082
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_svg_nonempty": true,
+        "svg_XML_valid": true
+      },
+      {
+        "stem": "fig5_sobol_and_identifiability",
+        "png_pixels": [
+          3543,
+          2043
+        ],
+        "dpi": [
+          299.9994,
+          299.9994
+        ],
+        "pdf_svg_nonempty": true,
+        "svg_XML_valid": true
+      }
+    ],
+    "tables": [
+      {
+        "stem": "table1_model_priors_and_provenance",
+        "data_rows": 41,
+        "csv_rectangular": true,
+        "latex_longtable_balanced": true,
+        "latex_rendered": false
+      },
+      {
+        "stem": "table2_regime_thresholds_and_heterogeneity",
+        "data_rows": 53,
+        "csv_rectangular": true,
+        "latex_longtable_balanced": true,
+        "latex_rendered": false
+      },
+      {
+        "stem": "table3_clinical_alignment_and_confounding",
+        "data_rows": 19,
+        "csv_rectangular": true,
+        "latex_longtable_balanced": true,
+        "latex_rendered": false
+      },
+      {
+        "stem": "table4_sobol_and_identifiability_summary",
+        "data_rows": 48,
+        "csv_rectangular": true,
+        "latex_longtable_balanced": true,
+        "latex_rendered": false
+      }
+    ]
+  },
+  "Phase4_authorized": false,
+  "python": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+  "packages": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pytest": "9.2.0",
+    "ruff": "0.17.7",
+    "matplotlib": "3.11.2"
+  }
+}

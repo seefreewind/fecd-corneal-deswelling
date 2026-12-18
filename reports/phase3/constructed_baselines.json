@@ -1,0 +1,219 @@
+{
+  "candidates": [
+    {
+      "parameters": [
+        0.5423617920215767,
+        1.0,
+        1.5,
+        2.0
+      ],
+      "Hmax_m": 0.0006149996535243355,
+      "night_m": 1.405272143873554e-05,
+      "S0_60_m": 5.369059814095485e-06,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 3.1026012929976504e-06,
+          "extra120_m": 1.910926256888288e-06,
+          "extra240_m": 7.097819085400813e-07,
+          "extra_peak_m": 3.6233562593034323e-06,
+          "extra_peak_time_s": 2160.0,
+          "rebound_60to240_m": 2.392819384457569e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.4399560103323106e-19
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 8.25583810054294e-06,
+          "extra120_m": 5.0960595018891e-06,
+          "extra240_m": 1.882337334190346e-06,
+          "extra_peak_m": 8.573546765017052e-06,
+          "extra_peak_time_s": 3240.0,
+          "rebound_60to240_m": 6.373500766352594e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.1689054672109345e-19
+        }
+      }
+    },
+    {
+      "parameters": [
+        0.5418744823339231,
+        1.0,
+        2.0,
+        2.0
+      ],
+      "Hmax_m": 0.0006149996769335293,
+      "night_m": 1.851075876204138e-05,
+      "S0_60_m": 7.154964547381845e-06,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 3.094456506858175e-06,
+          "extra120_m": 1.893712731237734e-06,
+          "extra240_m": 6.900597166084165e-07,
+          "extra_peak_m": 3.6197331450616484e-06,
+          "extra_peak_time_s": 2160.0,
+          "rebound_60to240_m": 2.4043967902497585e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.5754812818929986e-19
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 8.23646082261998e-06,
+          "extra120_m": 5.051447142254595e-06,
+          "extra240_m": 1.8305606875493145e-06,
+          "extra_peak_m": 8.557356643313155e-06,
+          "extra_peak_time_s": 3240.0,
+          "rebound_60to240_m": 6.405900135070665e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.4230153513872246e-19
+        }
+      }
+    },
+    {
+      "parameters": [
+        0.541592319365719,
+        1.0,
+        2.3,
+        2.0
+      ],
+      "Hmax_m": 0.0006149996895142845,
+      "night_m": 2.1135579218631317e-05,
+      "S0_60_m": 8.22547945490725e-06,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 3.0895425162203805e-06,
+          "extra120_m": 1.8834279077660195e-06,
+          "extra240_m": 6.784596757042349e-07,
+          "extra_peak_m": 3.617537558128032e-06,
+          "extra_peak_time_s": 2160.0,
+          "rebound_60to240_m": 2.4110828405161456e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.7279472123987727e-19
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 8.224851906175413e-06,
+          "extra120_m": 5.024793252249977e-06,
+          "extra240_m": 1.8001041480898271e-06,
+          "extra_peak_m": 8.547665085702465e-06,
+          "extra_peak_time_s": 3240.0,
+          "rebound_60to240_m": 6.424747758085585e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.6940658945086007e-19
+        }
+      }
+    },
+    {
+      "parameters": [
+        0.5414082691911544,
+        1.0,
+        2.5,
+        2.0
+      ],
+      "Hmax_m": 0.0006149996973637154,
+      "night_m": 2.2865331306141652e-05,
+      "S0_60_m": 8.93870913421088e-06,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 3.0862584852345363e-06,
+          "extra120_m": 1.8765466785727923e-06,
+          "extra240_m": 6.708095310420598e-07,
+          "extra_peak_m": 3.6160685848336815e-06,
+          "extra_peak_time_s": 2160.0,
+          "rebound_60to240_m": 2.4154489541924765e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.4399560103323106e-19
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 8.217044989675647e-06,
+          "extra120_m": 5.006981458262642e-06,
+          "extra240_m": 1.7800484074946468e-06,
+          "extra_peak_m": 8.541138348855848e-06,
+          "extra_peak_time_s": 3240.0,
+          "rebound_60to240_m": 6.436996582181e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.4568966692773966e-19
+        }
+      }
+    }
+  ],
+  "thin": {
+    "parameters": [
+      0.541592319365719,
+      1.0,
+      2.3,
+      2.0
+    ],
+    "Hmax_m": 0.0006149996895142845,
+    "night_m": 2.1135579218631317e-05,
+    "S0_60_m": 8.22547945490725e-06,
+    "treatments": {
+      "S1": {
+        "status": "PASS",
+        "extra60_m": 3.0895425162203805e-06,
+        "extra120_m": 1.8834279077660195e-06,
+        "extra240_m": 6.784596757042349e-07,
+        "extra_peak_m": 3.617537558128032e-06,
+        "extra_peak_time_s": 2160.0,
+        "rebound_60to240_m": 2.4110828405161456e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.7279472123987727e-19
+      },
+      "S2": {
+        "status": "PASS",
+        "extra60_m": 8.224851906175413e-06,
+        "extra120_m": 5.024793252249977e-06,
+        "extra240_m": 1.8001041480898271e-06,
+        "extra_peak_m": 8.547665085702465e-06,
+        "extra_peak_time_s": 3240.0,
+        "rebound_60to240_m": 6.424747758085585e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.6940658945086007e-19
+      }
+    }
+  },
+  "thick": {
+    "parameters": [
+      0.4912281608393941,
+      1.0,
+      2.3,
+      2.0
+    ],
+    "Hmax_m": 0.000625999570800417,
+    "night_m": 2.245005021755172e-05,
+    "S0_60_m": 8.280127980492464e-06,
+    "treatments": {
+      "S1": {
+        "status": "PASS",
+        "extra60_m": 3.1550247416738987e-06,
+        "extra120_m": 1.9911567724664432e-06,
+        "extra240_m": 7.680977831657368e-07,
+        "extra_peak_m": 3.650335396812544e-06,
+        "extra_peak_time_s": 2160.0,
+        "rebound_60to240_m": 2.386926958508162e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 1.7279472123987727e-19
+      },
+      "S2": {
+        "status": "PASS",
+        "extra60_m": 8.358355778084379e-06,
+        "extra120_m": 5.284331393917122e-06,
+        "extra240_m": 2.0267839412221834e-06,
+        "extra_peak_m": 8.661103289594086e-06,
+        "extra_peak_time_s": 3240.0,
+        "rebound_60to240_m": 6.331571836862195e-06,
+        "overshoot_above_control": false,
+        "max_mass_residual_m": 2.1345230270808369e-19
+      }
+    }
+  },
+  "baseline_offset_um": 10.999881286132538,
+  "natural60_difference_um": 0.054648525585213395,
+  "tag": "CONSTRUCTED_BASELINE_SCENARIO_NOT_COHORT_FIT",
+  "drive_extension": "1.5/2/2.3/2.5mOsm counterfactual; not within F2019 scan range; tissue priors unchanged",
+  "target": "Virtual baseline615/626um only; no clinical curve or cohort objective function"
+}

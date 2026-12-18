@@ -1,0 +1,751 @@
+{
+  "source_files": [
+    {
+      "path": "data/clinical_benchmarks.json",
+      "sha256": "d9375930642c3bc77233478dd83a1406386896dca0302c2573dd0517a1520a89"
+    },
+    {
+      "path": "data/gate2r_study_design.json",
+      "sha256": "6f8025c3de2b96712250937ab291d0872501ce90fdbb8fc68422c57ae319eb57"
+    },
+    {
+      "path": "data/parameters_prior.json",
+      "sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511"
+    },
+    {
+      "path": "data/phase2_study_design.json",
+      "sha256": "bc534ab4120e8fc25bb72731a7b328dd6c83113895e5e6e57bd480d4a0372bd0"
+    },
+    {
+      "path": "data/phase3_study_design.json",
+      "sha256": "38fa441197121f959132b553059dac47154ba038420fb49e85a14b07e8ed16a0"
+    },
+    {
+      "path": "docs/DATA_PROVENANCE.md",
+      "sha256": "247177fa68cb4cbb47535749070f3bf97df639e7fac6cab5f40f98fce742b078"
+    },
+    {
+      "path": "docs/MODEL_SPEC.md",
+      "sha256": "20e79265a9105d5b10e783f0ce80cb724e280863a2830b4174d7376b425c391f"
+    },
+    {
+      "path": "figures/CAPTIONS.md",
+      "sha256": "cea1a0b51db636bd9dd6692cbbc017a1672c3a243c7669de578426b56e4d6df5"
+    },
+    {
+      "path": "figures/fig1_model_and_validation.pdf",
+      "sha256": "8dbdab70eb0dbabca06647e7b7f023ef4522d8f2d668dae03dacf7c033d5b76d"
+    },
+    {
+      "path": "figures/fig1_model_and_validation.png",
+      "sha256": "6e9623c1f90859d86d35cddf6a8cd387c2dbff0872c4b2cddea43e457ad319ce"
+    },
+    {
+      "path": "figures/fig1_model_and_validation.svg",
+      "sha256": "aacf8a8b0812c1368411b14dedbb7fc3a7bda803c5471c173ba18708c0617305"
+    },
+    {
+      "path": "figures/fig2_internal_regimes_and_heterogeneity.pdf",
+      "sha256": "3e572346fad2fd0127fe9e87418926bfc505b0e7d42f4c84c3af58285aa1393d"
+    },
+    {
+      "path": "figures/fig2_internal_regimes_and_heterogeneity.png",
+      "sha256": "a6ce65a55dd8a429661d08086493c90a8a0cf2641d945c248bd82e2d0435712a"
+    },
+    {
+      "path": "figures/fig2_internal_regimes_and_heterogeneity.svg",
+      "sha256": "7cbc3875e963c28f4f4c718bb61309e00c35f4e675d1f23a73bce10f6302a75b"
+    },
+    {
+      "path": "figures/fig3_hypertonic_regime_and_paradox.pdf",
+      "sha256": "24450dc4805c8a9d365e6695c75ab92959a1c4815c1bb1044848877686c88581"
+    },
+    {
+      "path": "figures/fig3_hypertonic_regime_and_paradox.png",
+      "sha256": "ce9c2356de6c9f58a9b3aba352937bab891d7501309474a7c76e9df130bab8b5"
+    },
+    {
+      "path": "figures/fig3_hypertonic_regime_and_paradox.svg",
+      "sha256": "ef3a20c9b3dafe03bda085b95c4bf48260851e57e834815d597619517adfe5a1"
+    },
+    {
+      "path": "figures/fig4_clinical_cohort_mapping.pdf",
+      "sha256": "450009a6f7b8b50a63542c5e92eb8f45a2e2606d3b0cfc28aa3a156a2ce0f6e1"
+    },
+    {
+      "path": "figures/fig4_clinical_cohort_mapping.png",
+      "sha256": "26847b0be5331605c38e8f4675436d729950ffc437aac6071e1182b496604f6c"
+    },
+    {
+      "path": "figures/fig4_clinical_cohort_mapping.svg",
+      "sha256": "b6d092386564c278be2e006f3c66cdcb48072f18c11fcfdfd4132fe6101518a4"
+    },
+    {
+      "path": "figures/fig5_sobol_and_identifiability.pdf",
+      "sha256": "ca06942a1201d0faf745f7f8f2c3d945569a1b00953c8db103a3456461df50f9"
+    },
+    {
+      "path": "figures/fig5_sobol_and_identifiability.png",
+      "sha256": "5dd05c7303e3b449233e42cdb19923f6c9d77dd1d7ccb39ca8ad8b7d408201db"
+    },
+    {
+      "path": "figures/fig5_sobol_and_identifiability.svg",
+      "sha256": "37ff3d65d5ab99cde8601ac761cb3dda09b769da0625f58791aa14b83e25adcc"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "cea252023bf545da738b81138a836a4694d9f08901981e7af6ffdb801a5071b3"
+    },
+    {
+      "path": "reports/phase1/gP_1.00_segment_3.npz",
+      "sha256": "dcdc971bafb91aacc3c2169ad4ee796ff56b001a7323bcdd5b8c935c6c8e6868"
+    },
+    {
+      "path": "reports/phase1_diagnostics.json",
+      "sha256": "feeb33c079bdb0a26c379fa7e47ebada14841495f135a13e3bd493836de847f0"
+    },
+    {
+      "path": "reports/phase2/environment_repair.json",
+      "sha256": "fa7ad0030542f851127cfe6177b7843676f542a1704873d3c9751d390afbe760"
+    },
+    {
+      "path": "reports/phase2/fisher.json",
+      "sha256": "58e4eb498778dc2eef8c4169f7296a4d2dd11d6e9fb6f2ec93778d6078a26d17"
+    },
+    {
+      "path": "reports/phase2/fisher_concordant_regimes.json",
+      "sha256": "0e045ed0b2a97c39b1364f5d1d238fbf3f0f2542f03319a79e2c7684d37ed3fc"
+    },
+    {
+      "path": "reports/phase2/fisher_step_check.json",
+      "sha256": "e77114af9562a5b963cf37eea30cd985a1c94cf36a8f6cf08546c75dc8d6f40c"
+    },
+    {
+      "path": "reports/phase2/gate2_summary.json",
+      "sha256": "ac649b54d4004971c2d2fac7e0c934dc60116a607e835d85dc771eafc628d5b1"
+    },
+    {
+      "path": "reports/phase2/identifiability_complete.json",
+      "sha256": "d2035841483b98b80a3d1fbd195390df7d7b8c78a498e7af951846671774dba9"
+    },
+    {
+      "path": "reports/phase2/m1_boundary.json",
+      "sha256": "8d68b9cc1e3ad5b8642f93023adb6f7f9c22244bb7a4c632a6a3b969f8a4b92e"
+    },
+    {
+      "path": "reports/phase2/m1_root_refinement.json",
+      "sha256": "a64a4845e9473233085964af06fc2c735610d9de7eaa2c575423ec4160223bda"
+    },
+    {
+      "path": "reports/phase2/m2_heterogeneity.json",
+      "sha256": "c1e7cbec13e3e2171d81d1008ae2ff1e4637866654c50ee331cd6369af6d9371"
+    },
+    {
+      "path": "reports/phase2/m3_checkpoint.json",
+      "sha256": "f022e2c3325d4519143fcedfc41a20d678342ca88e9018a35b0e3ea76c3ba2f7"
+    },
+    {
+      "path": "reports/phase2/m3_grid.json",
+      "sha256": "42a496b64c3ce83c2902626b8a80c9180956b10f20e1f29e6bb135634ba3de9b"
+    },
+    {
+      "path": "reports/phase2/m4_checkpoint.json",
+      "sha256": "c41bcb3617228bfdf649acd54aceb5e86e941fac5f7e30178a83b5816b008127"
+    },
+    {
+      "path": "reports/phase2/matched_exposure.json",
+      "sha256": "0d948b7fa92d16f350a3d71747e7fbf8ba44dd55f42dfd40188a293ae7553847"
+    },
+    {
+      "path": "reports/phase2/nominal.json",
+      "sha256": "42e610929264be5aa4526ad933eb409f730a24da7878518e8f01bf9779982474"
+    },
+    {
+      "path": "reports/phase2/paired_input_checks.json",
+      "sha256": "5c883a80bd100412f534b83b3ac757eaa750498ee0fc2c8eb83af3bf0d81580e"
+    },
+    {
+      "path": "reports/phase2/persistent_drive_sensitivity.json",
+      "sha256": "310eb00f28dd4a92d9463a83344564cf67a8d5bdec233698ad440354c12057da"
+    },
+    {
+      "path": "reports/phase2/profile_A_0.json",
+      "sha256": "0a93a6eeadbea22b1e57826f118b68c84ed2b030d7a09b1cb482e26bc98741b4"
+    },
+    {
+      "path": "reports/phase2/profile_A_1.json",
+      "sha256": "f1ab9861ccc6caaa5c9fdbd440cea24531acbb4eefcffe9508e890e0e66ca06a"
+    },
+    {
+      "path": "reports/phase2/profile_B_0.json",
+      "sha256": "45f6fb242a63d15c7c8b4a455e7322f9b09204f1f80fc4b37c8d8e0ed091bbe0"
+    },
+    {
+      "path": "reports/phase2/profile_B_1.json",
+      "sha256": "1c88d982f8cb736b96c0a1d0ac6128de7c26c67cff72d1fd09bc42cfd1d2b34a"
+    },
+    {
+      "path": "reports/phase2/profile_C_0.json",
+      "sha256": "e5cda8fe1cd554abd12d65de89f37f88d82e2b2c3db9a57c1a75602e6491f249"
+    },
+    {
+      "path": "reports/phase2/profile_C_1.json",
+      "sha256": "92a02ab5fa13974793a47d0770e2e1a7c5edc328689e970a9df175e5eb519f1f"
+    },
+    {
+      "path": "reports/phase2/profile_branch_failure_diagnostic.json",
+      "sha256": "608142ac44cde0682d6f6e154f34abb1c76274f8749e40a0a7c2bd38fa02da9c"
+    },
+    {
+      "path": "reports/phase2/profile_likelihood.json",
+      "sha256": "6698f3c6c159b638db7b5ed322631219cd1361f7b74f7c1e6406dc52214c6e32"
+    },
+    {
+      "path": "reports/phase2/profile_likelihood_multistart.json",
+      "sha256": "6698f3c6c159b638db7b5ed322631219cd1361f7b74f7c1e6406dc52214c6e32"
+    },
+    {
+      "path": "reports/phase2/profile_likelihood_single_start.json",
+      "sha256": "6e3a1cd8721320bf5b114525ffd138dcc7924747f0f6dea4d03a378db3d29302"
+    },
+    {
+      "path": "reports/phase2/profile_multistart_A_0.json",
+      "sha256": "89e9ca5e91011f2b4db67af84ef2b630105f11ce4ffc07ca75267f4e01a6308c"
+    },
+    {
+      "path": "reports/phase2/profile_multistart_A_1.json",
+      "sha256": "bd32034ed47818df0458e5ccce34e2f4fd0c5cc595e66bcc52b0188000a599e3"
+    },
+    {
+      "path": "reports/phase2/profile_multistart_B_0.json",
+      "sha256": "47b787b5c6edf5bbc015b20dd6283be16c06582d6b21560ab028ea57959e066f"
+    },
+    {
+      "path": "reports/phase2/profile_multistart_B_1.json",
+      "sha256": "c8dd92e9f83e641d23185e7f82b81dfb545f55ee638bd163a0c3247226e5ea91"
+    },
+    {
+      "path": "reports/phase2/profile_multistart_C_0.json",
+      "sha256": "3b32ef9648d51c29ad91a7b43855f368cc9d46fb644d92decb03599926b952c4"
+    },
+    {
+      "path": "reports/phase2/profile_multistart_C_1.json",
+      "sha256": "26a6568b08bcca1dc25f0e301d1e984bb0849dd70c9e939385c440f8b9f4ae34"
+    },
+    {
+      "path": "reports/phase2/profile_optimizer_crosscheck.json",
+      "sha256": "ac173d38a2c694614788e5237be718a207c9fe9a588b86fa01790bd1f42c3087"
+    },
+    {
+      "path": "reports/phase2/regime_map_data.json",
+      "sha256": "3e04ff2f3923d656fdc16a921be2e7d99c6460bf91cde3836a2a73f00e263f75"
+    },
+    {
+      "path": "reports/phase2/regime_map_primary_requested_range.json",
+      "sha256": "d1162978f5b83f590676034577042498aeb30c571236a78d2cfcd9ea29146e26"
+    },
+    {
+      "path": "reports/phase2/robustness_checks.json",
+      "sha256": "a0faf013c20d6360d2d69414ba0bafa904e3e3e83a3c3b703a2770f9e7e95eb3"
+    },
+    {
+      "path": "reports/phase2/sobol.json",
+      "sha256": "de984ae5551ba1c87abe3d2d5f16d2d1322c12f76c6631310c55e9751c7833c6"
+    },
+    {
+      "path": "reports/phase2r/analyze.py",
+      "sha256": "4ba84180f6db8c32484897f3e82b260dc9342fe0571d11861f0ed75598073018"
+    },
+    {
+      "path": "reports/phase2r/b_contrast.json",
+      "sha256": "01dba7744fa3bd1e9543a6944f44444e7c5b97714e3ca695171b81b5a60ad4c8"
+    },
+    {
+      "path": "reports/phase2r/calibration.json",
+      "sha256": "5e6a12184407bc24a1d036862987681b5b3dc2e28afa97981fa9335c64e63c07"
+    },
+    {
+      "path": "reports/phase2r/checkpoint_contract.json",
+      "sha256": "16aee18e375a7c639fcc6342897a53c41c24e42d1606bddfb1a0687d5ce92567"
+    },
+    {
+      "path": "reports/phase2r/corridor.json",
+      "sha256": "64e362754261c53f62674e926f694be7343154b2544ea2d5caa954f8be1e5868"
+    },
+    {
+      "path": "reports/phase2r/critical_D1.json",
+      "sha256": "6a1e6a2ce11789a311a7eed772382c1df88143239c6da7b5ab554634f3beccb3"
+    },
+    {
+      "path": "reports/phase2r/domain_audit.json",
+      "sha256": "00c06823a50de174c32ac6e6d880623e2882a20ccbbabb19e57f5a712b25d7a3"
+    },
+    {
+      "path": "reports/phase2r/envelope.json",
+      "sha256": "2a595468e8c2052515a43dc45c571e1df33329ef678a291802cfa6a4eddb5dde"
+    },
+    {
+      "path": "reports/phase2r/equal_impulse.json",
+      "sha256": "551316dc293baff1ef548daeeed4de1b25c3c12f2d67615ed899c2cfcb7c113c"
+    },
+    {
+      "path": "reports/phase2r/equal_impulse_4h_min.json",
+      "sha256": "4ec922bfba7066f4f8b6fa4b9edac26f8e21ad254b41512d304df26d039bcfbe"
+    },
+    {
+      "path": "reports/phase2r/fim_stencils_0.json",
+      "sha256": "ba1faf06183b24a86db1802c9ca4fc314bc77de8a9ae5a3973742029ac6b13a7"
+    },
+    {
+      "path": "reports/phase2r/fim_stencils_1.json",
+      "sha256": "a25ab5ee2f010262865f6b3cb0947b9a88ba07435623c5267b7bcf87a9bec9e1"
+    },
+    {
+      "path": "reports/phase2r/fim_stencils_2.json",
+      "sha256": "144824447ad9775624f502122f994ca6cf71488a026178ea47ce5ee7946478c4"
+    },
+    {
+      "path": "reports/phase2r/fim_stencils_3.json",
+      "sha256": "86d1ee80318ab8d43fbb37013276d318c19fd75b5b3ddb1c436aa20219d51d05"
+    },
+    {
+      "path": "reports/phase2r/fisher.json",
+      "sha256": "0c1cff30ece7934c72bf2febd5d7feece8e14b2be2d447c650069501300f9a8b"
+    },
+    {
+      "path": "reports/phase2r/quality.json",
+      "sha256": "4b0199fbbbe2ecdb7e9625169858711a7c759b4a193c9d034c9f672e40281a18"
+    },
+    {
+      "path": "reports/phase2r/run.py",
+      "sha256": "89fbbd70aebb52347f03cdc1469f69f3dbf3b221d15d6137c2bc83d174c29a19"
+    },
+    {
+      "path": "reports/phase2r/scientific_acceptance.json",
+      "sha256": "3d86746a841bf336f32e3759ba2c4eee0671561e85821ec14e7f58099c0b48e7"
+    },
+    {
+      "path": "reports/phase2r/sobol_20261217.json",
+      "sha256": "578ebd325ef1c1810aca8b5dd10fc0c0ada68d4165124414cdfb76138ae57a3d"
+    },
+    {
+      "path": "reports/phase2r/sobol_20261218.json",
+      "sha256": "7e8f0ff9ced1e7dfbeb45caf4babc5f7a13d84f2b775792c50884a8f09469713"
+    },
+    {
+      "path": "reports/phase2r/sobol_20261219.json",
+      "sha256": "ae0c812be7d088b37d414d4a0c852439b4b8bb8469e341504ce46fa5c8121d8c"
+    },
+    {
+      "path": "reports/phase2r/sobol_20261220.json",
+      "sha256": "dd4583762ad45f72e17f5c8591152c1dea93672a7c74a0f3447c7a77193b4a6c"
+    },
+    {
+      "path": "reports/phase2r/sobol_summary.json",
+      "sha256": "0399d51c7677f9f48ed96a6622c998cd9ad7e11ed9bbc79856865cc6f45356b0"
+    },
+    {
+      "path": "reports/phase2r/spectral.json",
+      "sha256": "dd9b6f85986d227231b323d8eb40b42f8e513c3243a2e11497de0cfff483c4ac"
+    },
+    {
+      "path": "reports/phase3/baseline_counterfactual.json",
+      "sha256": "a4bad635b898fb0ab8df56b47ecccbee6f550a7a522f6f95e1cd45b4fcbe9a80"
+    },
+    {
+      "path": "reports/phase3/cohort2019.json",
+      "sha256": "ec7bde9fde67f983122abd7170a54981305159a8d90ba916bd0341a8d1595edc"
+    },
+    {
+      "path": "reports/phase3/cohort_summary.json",
+      "sha256": "ea11027d006da431cabe5483c9e01c30a0e856d2d2c1fdc007ace728a544e781"
+    },
+    {
+      "path": "reports/phase3/constructed_baselines.json",
+      "sha256": "5ace2b1f7f711c8633aeada375a6e0063649c1cf8a51b4534e84d7a0accd237d"
+    },
+    {
+      "path": "reports/phase3/constructed_baselines.py",
+      "sha256": "6a541a685323ba75460e6b9c0aad0727d04376b516911ff585bb351245ab9c12"
+    },
+    {
+      "path": "reports/phase3/counterfactual_drug.json",
+      "sha256": "53985493aa20dfc0852c6d9ed0b84f803b000e2f867469ea8c34feeeac98b22e"
+    },
+    {
+      "path": "reports/phase3/hypoxia.json",
+      "sha256": "dfa11b5e72370e7fd1e8c0c93b694a99d7cfdf8c4a47568f69dc7671429b9830"
+    },
+    {
+      "path": "reports/phase3/matched_baseline_counterfactual.json",
+      "sha256": "c1e5fd3b8b1fce672fd2b79976ba581cac813bff3deae30c86aa59016e3fa075"
+    },
+    {
+      "path": "reports/phase3/pdf_intake.json",
+      "sha256": "e257837ea9a9360876a32231d6a708528aac5cca11e2d7a11b776dd50027a0e1"
+    },
+    {
+      "path": "reports/phase3/quality.json",
+      "sha256": "7e9d9f61301fcb5ad4b64c4004d71a93fee5ffb8f373b370df5a4782abb6afdc"
+    },
+    {
+      "path": "reports/phase3/reproduction_sources.json",
+      "sha256": "5f8cd64eb2aa8b8ede641e5687b3b3d34ab305cec475bf589a358218beaf898e"
+    },
+    {
+      "path": "reports/phase3/run.py",
+      "sha256": "75c5c0230f6aa060a929afe7feacf725f6222d3cf5384374e2211a416262c9a1"
+    },
+    {
+      "path": "reports/phase3/scientific_acceptance.json",
+      "sha256": "803c7bbec37498b9d69e6a1dceb28ca86efd687c60a586d40c01dbfd77613b16"
+    },
+    {
+      "path": "reports/phase3/sobol_20261221.json",
+      "sha256": "647c6df93af56a0a5c05433055b7428b4953c447a0afb28eae796d49c6bd4a70"
+    },
+    {
+      "path": "reports/phase3/sobol_20261222.json",
+      "sha256": "3d04a7812c1ef6b67c6b08b54c8a221b46bb86eb8967259a78c64e2236b8618b"
+    },
+    {
+      "path": "reports/phase3/sobol_20261223.json",
+      "sha256": "8889c2da27484a838c3c973f4e718de5e377e92d67ab635a18a4882bc103d26a"
+    },
+    {
+      "path": "reports/phase3/sobol_20261224.json",
+      "sha256": "ed6a57f3ef726aa8700be2b6d08dea6b587fe9acb05e1009ab88515cfd7c9a97"
+    },
+    {
+      "path": "reports/phase3/sobol_convergence_diagnostic.json",
+      "sha256": "136b5a37d75cadd0f71b50a5bad8c88e5197abc457cd0a562d15d316e7bcdc3f"
+    },
+    {
+      "path": "reports/phase3/sobol_summary.json",
+      "sha256": "a13689cefa2472cd93acb813b8a5d01e346d630e0b61a7b39d80d3cec2ac5d98"
+    },
+    {
+      "path": "reports/phase3/timing.json",
+      "sha256": "f0af17a1234ee9765ee849bb74a663fcfb60a78eb226dc0db3f6e1aad26d228c"
+    },
+    {
+      "path": "reports/phase3/timing.py",
+      "sha256": "a7c69ed18da5d678754f7286a240ac818d3eae23ff537c8333127ac7acd58009"
+    },
+    {
+      "path": "reports/phase3/visual_QA.json",
+      "sha256": "5149344a3f583df9122a4678e07a343a67e93cf806432bb549365f0ad8867134"
+    },
+    {
+      "path": "reports/phase3r/clinical_benchmarks_pre_revision.json",
+      "sha256": "516caad9a5d22f63a38302ccef2ae9f7515cbae716217de94b60021e549be810"
+    },
+    {
+      "path": "reports/phase3r/core.py",
+      "sha256": "94128d9c6ae57e12b1f00cb1a1a4e915a74c71cc35b61873c4790c7b77165fa5"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol.py",
+      "sha256": "3897e36cc5d1c5f501b23b2ee526572776d0b37073840d4352bad1c16db7ab07"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261217.json",
+      "sha256": "be81c2e85f39516165a6cd17575f13ec24bef629bf9f1eb42ba9e8a50cba192b"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261218.json",
+      "sha256": "d4b78e724d1fe45d5f1802c8618f363e2925b187682f7c2ca7a2d8ddd81104a2"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261219.json",
+      "sha256": "72eb32c58e003923e8ebb2f35ab52f5ad3e1f06baa30981e16d0cb42fbbd826e"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261220.json",
+      "sha256": "956bff942f400651091b63b10d5438812ee81a70586e8f9d93d99da3b0762942"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261221.json",
+      "sha256": "5d9d182470bf899ed0e7770f9ad7e035b4d37d1c7927f305074ffa561de2c95e"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261222.json",
+      "sha256": "cb9c6a28a3cd60d3863f8995d54b067e21523c01a77d1573ad411115e36dd2cd"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261223.json",
+      "sha256": "ccdea6adb427d333b3788a4b18627c7710eb61c627d6d42e5827b55a01085d7e"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_N512_20261224.json",
+      "sha256": "8c2e35f20d5a42dfe5f14d8f97bd116ed407773fd65806d9ba5bdd12f848bedf"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_predeclaration.json",
+      "sha256": "0d9cafdf4eb261cbf99e90a887eedc28da0145fd99f7e832a2544518ab069c77"
+    },
+    {
+      "path": "reports/phase3r/corrected_sobol_summary_N512.json",
+      "sha256": "093d589cda53a509490ddc029663030fbbba207f175b6d03528094a68bf59055"
+    },
+    {
+      "path": "reports/phase3r/corridor.json",
+      "sha256": "dbb1382395001994c0032d8070ea6c13ee37245947ede30cb9d02b9c90c6f18e"
+    },
+    {
+      "path": "reports/phase3r/corridor.py",
+      "sha256": "a0301fef3e12667394894ac3df22b04a4cb9674d2186a7f45136f868e6268632"
+    },
+    {
+      "path": "reports/phase3r/final_quality.json",
+      "sha256": "7f15d53a8195a2a8fde2c9802221c3e7155792be76dea545204036242ff6365c"
+    },
+    {
+      "path": "reports/phase3r/fisher_corrected.json",
+      "sha256": "fbb70e752414afb4813c7e20cfb142a562ba304bda857f5d8373a3a528770faf"
+    },
+    {
+      "path": "reports/phase3r/fisher_corrected.py",
+      "sha256": "b17c02a5ec8479093a87da66769358d4cda30309c09c214f5eb0c0eb59cf9be0"
+    },
+    {
+      "path": "reports/phase3r/gate3r_summary.json",
+      "sha256": "ecba9ab8216cc9e16246db224ad565a86b5223e85c450ac830e11e7f96a46b63"
+    },
+    {
+      "path": "reports/phase3r/hypoxia.json",
+      "sha256": "bd8131950b44da9529d0daeeb279d1e4dbd83d0fc12fef6229c06bcea1da42ce"
+    },
+    {
+      "path": "reports/phase3r/predeclared_extension.json",
+      "sha256": "882bb58344f522d122093b6e4e2cecfc31cdb94df9cc8d023dbe7f4c82a8b058"
+    },
+    {
+      "path": "reports/phase3r/protocols.json",
+      "sha256": "145032386a903722cf5dc1061d97181da8310a516cbe300dbfdf2ed0983c2b09"
+    },
+    {
+      "path": "reports/phase3r/publication_consistency.json",
+      "sha256": "34d5d9843e4839c1dd2cc5e35a8c1f12013a78a81661c6b937baf341587bd70a"
+    },
+    {
+      "path": "reports/phase3r/publication_metadata.json",
+      "sha256": "2fbc4cd5bf6fb82201003281d7e438c064accc56db7f21b46b03cdd33dce11a9"
+    },
+    {
+      "path": "reports/phase3r/publication_sources.json",
+      "sha256": "1421d340137d75866a828f0243124ff5d69967dabbb0972314816afce1142855"
+    },
+    {
+      "path": "reports/phase3r/run_revision.py",
+      "sha256": "27bc324647a1e1fbcc72dc0e9dfad61361d4229087c36b63809a34c8835de746"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261217.json",
+      "sha256": "44c16ab66a12ffb40072c86b78f8830cd998875871c64d7b85330c9b89dbe61b"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261218.json",
+      "sha256": "961383d5d076cc45d839a3508739d43b209e115669120293c0026d6ce42e31f5"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261219.json",
+      "sha256": "dd5c89be522612d762b763e79445aa94515c90fd28a19744bddc37bf542595a9"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261220.json",
+      "sha256": "d2184ee6a5351c6f78dbda0fea27a2bb3b5d3e6275359caf33ddab6f79e9f775"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261221.json",
+      "sha256": "2606f3e8b96bdbb960d43d9676940d348b8cd74bb9fa2e8f3679bde336afb537"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261222.json",
+      "sha256": "a3ecaffc8044e20919973a4a63f54ed899369e96965ec45bc7de9ca0096c22ae"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261223.json",
+      "sha256": "fef72f80d265c888029f30fc37f8369eb0a6ad226f805fcf7c5cea942051a1ac"
+    },
+    {
+      "path": "reports/phase3r/sobol_N512_20261224.json",
+      "sha256": "5a1869c54bc4221a2dfa41dd31e8528ee71b634d8991fbadd4761865a8a43e2a"
+    },
+    {
+      "path": "reports/phase3r/sobol_final.json",
+      "sha256": "093d589cda53a509490ddc029663030fbbba207f175b6d03528094a68bf59055"
+    },
+    {
+      "path": "reports/phase3r/sobol_summary_N512.json",
+      "sha256": "5de55460d5a22ffa2a3d6a9923fa4e254c376dd81dcd397c79d60a2ea11aa76b"
+    },
+    {
+      "path": "reports/phase3r/source_checkpoint_resume.json",
+      "sha256": "0ce955578f7b246ff929c409cc7a308192a529a967f7be6616cddb846404b7c6"
+    },
+    {
+      "path": "reports/phase3r/timing.json",
+      "sha256": "7aa083c51bd47fa43554968360a77c853c030df9a7c593e3941913be71ba9158"
+    },
+    {
+      "path": "reports/phase3r/timing.py",
+      "sha256": "7cd53bf972d250b4549bddac9ef7022cb2cf4eb37b95d2e6712c4c5790671a9e"
+    },
+    {
+      "path": "reports/phase3r/visual_QA_final.json",
+      "sha256": "5f68a1bc56e35ae667112d2df0044fdc3e12b4725399445af465dd67b58f4f3f"
+    },
+    {
+      "path": "reports/phase4r3/archive_pre_r3/tables/table1_model_priors_and_provenance.csv",
+      "sha256": "d73a7be3450e56b34ad0149c51d93d8eb1b75103127c1fb1839bb3f8c8f9da7e"
+    },
+    {
+      "path": "reports/phase4r3/archive_pre_r3/tables/table2_regime_thresholds_and_heterogeneity.csv",
+      "sha256": "81d7998d9f02d7b0fe3c7842cf00b004304f206950e27830884e26e355c26c73"
+    },
+    {
+      "path": "reports/phase4r3/archive_pre_r3/tables/table3_clinical_alignment_and_confounding.csv",
+      "sha256": "8b71184a350ed567b5a24f12dc5dbd406de064a23053f5558c7f20d46421cb6c"
+    },
+    {
+      "path": "reports/phase4r3/archive_pre_r3/tables/table4_sobol_and_identifiability_summary.csv",
+      "sha256": "0581b9851238f1269b103949447c6c087283edfb05a6f4036f816871b7899702"
+    },
+    {
+      "path": "reports/phase4r3/figure_source_hashes.json",
+      "sha256": "86ef604cbf7816af36db1fbcb02be534cf556d8460baf2ae9b62e7011d5a467b"
+    },
+    {
+      "path": "reports/phase4r3/redraw.py",
+      "sha256": "08a7e196da8e9ecadf6c2e954ebcca5bf2fc67990be651b35745b10239af1166"
+    },
+    {
+      "path": "reports/phase4r3/table_layout.json",
+      "sha256": "63df8a38a43ec4f05b70e6619c7c374abd05985c406a924232f3a7d1c6424a89"
+    },
+    {
+      "path": "reports/steady_state_diagnostics.json",
+      "sha256": "5c20400dadf0aa5f5bb30de83e0cd46b18a8805ed86afbc4eabccb540814325e"
+    },
+    {
+      "path": "src/cornea_model/__init__.py",
+      "sha256": "8482d7a84fe73f8ad689c26cbf5903f3a4b2cdb2a72b7621cc111f73828d198b"
+    },
+    {
+      "path": "src/cornea_model/constitutive.py",
+      "sha256": "b2656e3eb79a5b62bfc534732489028f128f1c89a10e20979efed383c35711c0"
+    },
+    {
+      "path": "src/cornea_model/effective_steady.py",
+      "sha256": "f719b1401cc91c490732534836e2ec0254ef7e2e4a912852e23a46822f71deea"
+    },
+    {
+      "path": "src/cornea_model/identifiability.py",
+      "sha256": "558e3f4bb8b968c729b979440833c63da2325e1a09c847fbddf480e4ace115dc"
+    },
+    {
+      "path": "src/cornea_model/mechanisms.py",
+      "sha256": "09e7377d6f8346ff88bb7f38a56cb50105732a6ebb04aa591ed6e86aa279d68a"
+    },
+    {
+      "path": "src/cornea_model/phase1_audit.py",
+      "sha256": "47886de9a95db9d18d89c4f98569defc8c9afc6053503401e390671228e87c4d"
+    },
+    {
+      "path": "src/cornea_model/phase2_scans.py",
+      "sha256": "5ed788647210ff9c05ee620359db44c2db341fdbdba6272ad24e3c14ac9e10fc"
+    },
+    {
+      "path": "src/cornea_model/refinement.py",
+      "sha256": "081c60883894e2dc1e6dbbcff3c6523fd03632abdc493ea599c471002cad7586"
+    },
+    {
+      "path": "src/cornea_model/steady_state.py",
+      "sha256": "1b7f68960943693397329bf5a738e4c0a0b9dcffce5363acdaa77ef8b531b024"
+    },
+    {
+      "path": "src/cornea_model/transient.py",
+      "sha256": "4b07065ac0e038a37a9839912f0d4596237979a604c9552d809f0422a6fbce8f"
+    },
+    {
+      "path": "tables/README.md",
+      "sha256": "ff743baab26b086c29e7fff6a6072610a4f98c1bfc4c25ed10e0b8547475e058"
+    },
+    {
+      "path": "tables/table1_model_priors_and_provenance.csv",
+      "sha256": "dddff07036449bda0e39d09144d5b4cac83986459e5c98f01456cd1538778e50"
+    },
+    {
+      "path": "tables/table1_model_priors_and_provenance.md",
+      "sha256": "10e0eb27ec7c6845c6178c0c1035717c85cb84072d029a893301b1de441fb85e"
+    },
+    {
+      "path": "tables/table1_model_priors_and_provenance.tex",
+      "sha256": "2d5ccb08707d6001c39c9eb3e06e2a10a73971bb023f9dcddb287d5d7fc9fe1c"
+    },
+    {
+      "path": "tables/table2_regime_thresholds_and_heterogeneity.csv",
+      "sha256": "2186c871cd0577cd1c1e9352f40f1197244bb85dac6b9539bb56a417dae5ba26"
+    },
+    {
+      "path": "tables/table2_regime_thresholds_and_heterogeneity.md",
+      "sha256": "8958d4d6fde934c9834e5401d8984ef0353c6eb8c60144323c50ffae2bdae689"
+    },
+    {
+      "path": "tables/table2_regime_thresholds_and_heterogeneity.tex",
+      "sha256": "849ff930b1858b526ab3cd862208a23467d65aabcfca52e591d0949689b51db3"
+    },
+    {
+      "path": "tables/table3_clinical_alignment_and_confounding.csv",
+      "sha256": "3265c229f92d97b9393e7e4b1629acc40c4a7abb5124cbea2e9fbd22820449d9"
+    },
+    {
+      "path": "tables/table3_clinical_alignment_and_confounding.md",
+      "sha256": "c0262eb8210b853ee511ff4afffd757ef9fe6a4e5e955e167e150b3eccc33357"
+    },
+    {
+      "path": "tables/table3_clinical_alignment_and_confounding.tex",
+      "sha256": "cb093386097c92a9072abc9db8a14fa2fdea2e58a7aacfab4c331270fc7cfb71"
+    },
+    {
+      "path": "tables/table4_sobol_and_identifiability_summary.csv",
+      "sha256": "3680a48bbcf76b6e28d67baedd84544fb61c42af6a9f43c8bf0107a1660be54b"
+    },
+    {
+      "path": "tables/table4_sobol_and_identifiability_summary.md",
+      "sha256": "d2a35589cff18e8692e844fd801b0ce8ffe81ce06835faa6b66ea0017aaa24f1"
+    },
+    {
+      "path": "tables/table4_sobol_and_identifiability_summary.tex",
+      "sha256": "cde5c04fd0e8fc06b9b41327c624c4caddd810f41269e543b8812c90c228ab0e"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "90f66de29560b3f39ee82489778fa6aa42d6b7663012608a634c941626449dcc"
+    },
+    {
+      "path": "tests/test_gate0.py",
+      "sha256": "caabfcca118f4c389cc7a857e7757a268551763cd84a4e17524bac5b1274ffaf"
+    },
+    {
+      "path": "tests/test_gate0r3.py",
+      "sha256": "00ea5313d535c8b813510fcbaad658985e1b45bde0857671e96eeba7a52fd7f9"
+    },
+    {
+      "path": "tests/test_phase1_gate1.py",
+      "sha256": "f69381f6127e129904ce877d5c908e5719e1442f29eadaa6308e59c4b9b98ac4"
+    }
+  ],
+  "presentation_redactions": [
+    "docs/DATA_PROVENANCE.md: local MinerU executable path"
+  ],
+  "excluded": [
+    "third-party PDFs and extracted full text",
+    "patient-level data (none used)",
+    "PDE working caches",
+    "manuscript drafts",
+    "credentials and local logs"
+  ],
+  "new_PDE_runs": 0
+}

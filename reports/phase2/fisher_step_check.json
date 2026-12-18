@@ -1,0 +1,5 @@
+{
+  "step_coarse": 0.005,
+  "step_fine": 0.0025,
+  "relative_jacobian_change": 4.548581258534471e-07
+}

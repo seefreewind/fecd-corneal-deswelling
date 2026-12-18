@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software and data archive when using these materials."
+title: "FECD corneal deswelling: code and research data"
+version: 1.0.0
+date-released: 2026-12-18
+license: CC-BY-4.0
+repository-code: "https://github.com/seefreewind/fecd-corneal-deswelling"
+authors:
+  - family-names: "Zhang"
+    given-names: "Yu"
+    affiliation: "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"
+  - family-names: "Li"
+    given-names: "Yimeng"
+    affiliation: "Wenzhou Medical University"
+  - family-names: "Wu"
+    given-names: "Shuting"
+    affiliation: "Wenzhou Medical University"
+  - family-names: "Chen"
+    given-names: "Jieling"
+    affiliation: "The Second Affiliated Hospital and Yuying Children's Hospital of Wenzhou Medical University"

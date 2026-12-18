@@ -1,0 +1,106 @@
+{
+  "classification": "MECHANISM_SENSITIVITY_ASSUMPTIONS_NOT_LITERATURE_MATERIAL_PRIORS",
+  "prior_sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511",
+  "NaCl": {
+    "mass_volume_assumption": "5g/100mL (w/v)",
+    "molar_mass_g_mol": 58.443,
+    "source": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647145",
+    "stock_ideal_osmolarity_osmol_m3": 1711.0689047447943,
+    "temperature_K": 308.15,
+    "ideal_vant_hoff_factor_assumption": 2,
+    "baseline_osmolarity_osmol_m3": 308,
+    "stock_excess_osmotic_pressure_Pa": 3594805.1640255693,
+    "dilution_grid": [
+      {
+        "pulse_Pa": 200000.0,
+        "volume_fraction": 0.05563583862665705,
+        "retained_drop_to_tear_volume_ratio": 0.0589135429978077
+      },
+      {
+        "pulse_Pa": 700000.0,
+        "volume_fraction": 0.19472543519329968,
+        "retained_drop_to_tear_volume_ratio": 0.24181247453164245
+      },
+      {
+        "pulse_Pa": 1500000.0,
+        "volume_fraction": 0.41726878969992787,
+        "retained_drop_to_tear_volume_ratio": 0.7160570470990546
+      }
+    ]
+  },
+  "protocols": {
+    "S0": "untreated",
+    "S1": {
+      "pulse_min": [
+        0,
+        30
+      ],
+      "timing_status": "CONCEPTUAL_UNVERIFIED_MINUTE_SCHEDULE"
+    },
+    "S2": {
+      "pulse_min": [
+        0,
+        12,
+        24,
+        36,
+        48
+      ],
+      "timing_status": "UNIFORM_TIMING_ASSUMPTION_NO_VERIFIED_INTERVAL_IN_REGISTRY"
+    },
+    "S3": {
+      "pulse_min": [
+        0
+      ],
+      "half_life_multiplier": 7.5,
+      "status": "CONCEPTUAL_NOT_ESTIMATED_FROM_AGRAWAL"
+    }
+  },
+  "half_life_min_grid": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    40,
+    60
+  ],
+  "detectability_thresholds_um": [
+    3,
+    5,
+    10
+  ],
+  "threshold_status": "PRESPECIFIED_SENSITIVITY_SCENARIOS_NOT_VALIDATED_CLINICAL_LIMITS",
+  "noise_sd_CCT_um": 2.0,
+  "noise_status": "SYNTHETIC_MEASUREMENT_ASSUMPTION",
+  "clinical_curves_status": "PENDING_DIGITIZATION",
+  "physical_reference_records": [
+    {
+      "id": "NaCl_molar_mass",
+      "value": 58.443,
+      "unit": "g/mol",
+      "range_or_uncertainty": "NIST quoted molecular weight; no uncertainty provided on retrieved page",
+      "source_citation": "NIST Chemistry WebBook SRD69, sodium chloride CAS7647-14-5, https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647145; verified 2026-12-17",
+      "verification_status": "LITERATURE_STANDARD",
+      "original_value_and_unit": "58.443 g/mol",
+      "si_value": 0.058443,
+      "si_unit": "kg/mol",
+      "si_conversion_formula": "58.443 g/mol * 1e-3 kg/g",
+      "species": "not applicable (chemical reference)",
+      "temperature": "molar mass treated as temperature independent",
+      "source_file": "https://webbook.nist.gov/cgi/cbook.cgi?ID=C7647145",
+      "page_or_table_or_eq": "NIST species header, Molecular weight"
+    }
+  ],
+  "scope_amendment": {
+    "primary_half_life_min": [
+      1,
+      60
+    ],
+    "extra_exploratory_half_lives_min": [
+      0.03,
+      0.1,
+      0.3
+    ],
+    "justification": "All valid primary points had >5um extra60, so seconds-scale exploration was added to locate model response thresholds. Not physiological validation."
+  }
+}

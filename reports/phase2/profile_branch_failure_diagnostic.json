@@ -1,0 +1,42 @@
+{
+  "issue": "Single ascending warm-start reached a wrong nuisance branch, including nonzero chi2 at known truth.",
+  "correction": "Truth-centered continuation, independent truth starts, scaled nuisance Jacobian; no observation/prior changed.",
+  "rows": [
+    {
+      "design": "A",
+      "parameter": "gP",
+      "single_start_truth_chi2": 14.061301748252212,
+      "multistart_truth_chi2": 0.0
+    },
+    {
+      "design": "A",
+      "parameter": "gk",
+      "single_start_truth_chi2": 1.6492236580202768e-22,
+      "multistart_truth_chi2": 0.0
+    },
+    {
+      "design": "B",
+      "parameter": "gP",
+      "single_start_truth_chi2": 1.0602635794421718e-20,
+      "multistart_truth_chi2": 0.0
+    },
+    {
+      "design": "B",
+      "parameter": "gk",
+      "single_start_truth_chi2": 6.0054605698363385e-22,
+      "multistart_truth_chi2": 0.0
+    },
+    {
+      "design": "C",
+      "parameter": "gP",
+      "single_start_truth_chi2": 25.183316294552384,
+      "multistart_truth_chi2": 0.0
+    },
+    {
+      "design": "C",
+      "parameter": "gk",
+      "single_start_truth_chi2": 1.7943680061291909e-22,
+      "multistart_truth_chi2": 0.0
+    }
+  ]
+}

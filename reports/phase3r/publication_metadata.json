@@ -1,0 +1,57 @@
+[
+  {
+    "file": "figures/fig1_model_and_validation.png",
+    "pixels": [
+      3527,
+      2044
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  {
+    "file": "figures/fig2_internal_regimes_and_heterogeneity.png",
+    "pixels": [
+      3543,
+      2047
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  {
+    "file": "figures/fig3_hypertonic_regime_and_paradox.png",
+    "pixels": [
+      3640,
+      1309
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  {
+    "file": "figures/fig4_clinical_cohort_mapping.png",
+    "pixels": [
+      2959,
+      1161
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  },
+  {
+    "file": "figures/fig5_sobol_and_identifiability.png",
+    "pixels": [
+      3559,
+      1311
+    ],
+    "dpi": [
+      299.9994,
+      299.9994
+    ]
+  }
+]

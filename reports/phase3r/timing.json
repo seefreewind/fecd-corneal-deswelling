@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "label": "single0",
+      "status": "PASS",
+      "extra60_um": 9.759007432834538,
+      "AUC_um_h": 25.240685619032035,
+      "wmin": 3.626619616159539,
+      "mass_max_m": 1.4230153513872246e-19
+    },
+    {
+      "label": "single10",
+      "status": "PASS",
+      "extra60_um": 10.674104428401161,
+      "AUC_um_h": 24.563558774709914,
+      "wmin": 3.509244509929161,
+      "mass_max_m": 1.7618285302889447e-19
+    },
+    {
+      "label": "five",
+      "status": "PASS",
+      "extra60_um": 10.8025266066723,
+      "AUC_um_h": 24.79295721254802,
+      "wmin": 3.8286461333024033,
+      "mass_max_m": 1.6940658945086007e-19
+    }
+  ],
+  "contrasts": {
+    "extra60_um": {
+      "five_minus_single0": 1.0435191738377618,
+      "timing_shift_single10_minus_single0": 0.915096995566623,
+      "fractionation_vs_centered_single": 0.12842217827113878,
+      "timing_fraction": 0.876933571044182,
+      "fractionation_fraction": 0.12306642895581797
+    },
+    "AUC_um_h": {
+      "five_minus_single0": -0.44772840648401413,
+      "timing_shift_single10_minus_single0": -0.677126844322121,
+      "fractionation_vs_centered_single": 0.22939843783810687,
+      "timing_fraction": 1.5123606957163156,
+      "fractionation_fraction": -0.5123606957163157
+    }
+  },
+  "caution": "Algebraic timing/fractionation contrasts, not a unique causal attribution to conductivity self-choking; nonlinear state trajectories differ."
+}

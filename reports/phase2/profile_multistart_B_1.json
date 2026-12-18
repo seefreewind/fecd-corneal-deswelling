@@ -1,0 +1,294 @@
+{
+  "design": "B",
+  "parameter": "gk",
+  "rows": [
+    {
+      "fixed_value": 0.05,
+      "chi2": 90.34088939809386,
+      "optimized_theta": [
+        0.9999999999999996,
+        0.05,
+        1.3797524048818823
+      ],
+      "success": true,
+      "optimality": 8.94248441967332e-06,
+      "nfev": 4,
+      "message": "`gtol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -1.887379141862768e-15,
+            0.35065063723274115
+          ],
+          "chi2": 90.34088939809386,
+          "success": true,
+          "nfev": 4,
+          "optimality": 8.94248441967332e-06,
+          "message": "`gtol` termination condition is satisfied."
+        },
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 90.3408893981607,
+          "success": true,
+          "nfev": 8,
+          "optimality": 1.9133180933912626e-05,
+          "message": "`gtol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 0.1,
+      "chi2": 45.08690209325337,
+      "optimized_theta": [
+        0.9999999999999981,
+        0.1,
+        1.4199911472073878
+      ],
+      "success": true,
+      "optimality": 1.1535012984836277e-05,
+      "nfev": 4,
+      "message": "`gtol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -2.864375403532945e-14,
+            0.38346067343345935
+          ],
+          "chi2": 45.08690209325337,
+          "success": true,
+          "nfev": 4,
+          "optimality": 1.1535012984836277e-05,
+          "message": "`gtol` termination condition is satisfied."
+        },
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 45.086902093504335,
+          "success": true,
+          "nfev": 8,
+          "optimality": 3.43038526000052e-05,
+          "message": "`ftol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 0.2,
+      "chi2": 12.53697637522136,
+      "optimized_theta": [
+        0.9999999999999714,
+        0.2,
+        1.4673538453254051
+      ],
+      "success": true,
+      "optimality": 3.4936630064656898e-06,
+      "nfev": 9,
+      "message": "`gtol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -0.16070308197213037,
+            0.2741375246834494
+          ],
+          "chi2": 12.536976381668811,
+          "success": true,
+          "nfev": 6,
+          "optimality": 6.517927821644185e-06,
+          "message": "`gtol` termination condition is satisfied."
+        },
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 12.53697637522136,
+          "success": true,
+          "nfev": 9,
+          "optimality": 3.4936630064656898e-06,
+          "message": "`gtol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 0.4,
+      "chi2": 3.6201968302846588,
+      "optimized_theta": [
+        0.8515448725988483,
+        0.4,
+        1.3153956891759946
+      ],
+      "success": true,
+      "optimality": 2.4449071012531155e-05,
+      "nfev": 7,
+      "message": "`ftol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -0.4455922840049734,
+            0.052535313259349375
+          ],
+          "chi2": 3.62019683031834,
+          "success": true,
+          "nfev": 6,
+          "optimality": 2.357990244423679e-05,
+          "message": "`ftol` termination condition is satisfied."
+        },
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 3.6201968302846588,
+          "success": true,
+          "nfev": 7,
+          "optimality": 2.4449071012531155e-05,
+          "message": "`ftol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 0.8,
+      "chi2": 0.2179433079095343,
+      "optimized_theta": [
+        0.6404448384421262,
+        0.8,
+        1.0539397794701708
+      ],
+      "success": true,
+      "optimality": 1.3330591307179815e-06,
+      "nfev": 5,
+      "message": "`gtol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 0.2179433079095343,
+          "success": true,
+          "nfev": 5,
+          "optimality": 1.3330591307179815e-06,
+          "message": "`gtol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 0.9563524997900372,
+      "chi2": 0.0,
+      "optimized_theta": [
+        0.6,
+        0.9563524997900372,
+        1.0
+      ],
+      "success": true,
+      "optimality": 0.0,
+      "nfev": 1,
+      "message": "`gtol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 0.0,
+          "success": true,
+          "nfev": 1,
+          "optimality": 0.0,
+          "message": "`gtol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 1.6,
+      "chi2": 2.0064298714961013,
+      "optimized_theta": [
+        0.5120523839674411,
+        1.6,
+        0.8779588518697936
+      ],
+      "success": true,
+      "optimality": 3.653820996097096e-05,
+      "nfev": 6,
+      "message": "`ftol` termination condition is satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 2.0064298714961013,
+          "success": true,
+          "nfev": 6,
+          "optimality": 3.653820996097096e-05,
+          "message": "`ftol` termination condition is satisfied."
+        }
+      ]
+    },
+    {
+      "fixed_value": 3.0,
+      "chi2": 8.916709003783811,
+      "optimized_theta": [
+        0.4498056203301453,
+        3.0,
+        0.7867241669705987
+      ],
+      "success": true,
+      "optimality": 2.5472465413466405e-05,
+      "nfev": 7,
+      "message": "Both `ftol` and `xtol` termination conditions are satisfied.",
+      "optimizer_trials": [
+        {
+          "start_log_nuisance": [
+            -0.6693283467397811,
+            -0.13015555219719754
+          ],
+          "chi2": 8.916709003829622,
+          "success": true,
+          "nfev": 6,
+          "optimality": 6.819579040840639e-05,
+          "message": "`ftol` termination condition is satisfied."
+        },
+        {
+          "start_log_nuisance": [
+            -0.5108256237659907,
+            0.0
+          ],
+          "chi2": 8.916709003783811,
+          "success": true,
+          "nfev": 7,
+          "optimality": 2.5472465413466405e-05,
+          "message": "Both `ftol` and `xtol` termination conditions are satisfied."
+        }
+      ]
+    }
+  ],
+  "algorithm": "TRUTH_CENTERED_MULTISTART_FULL_PDE",
+  "truth_theta": [
+    0.6,
+    0.9563524997900372,
+    1.0
+  ],
+  "truth_recovered": true,
+  "processing_order": [
+    0.9563524997900372,
+    0.8,
+    1.6,
+    0.4,
+    3.0,
+    0.2,
+    0.1,
+    0.05
+  ],
+  "LR95_cutoff": 3.841459,
+  "grid_supported_CI": [
+    0.4,
+    1.6
+  ],
+  "lower_censored": false,
+  "upper_censored": false,
+  "CI_interpretation": "Grid-supported interval; censored endpoints are not finite bounds. Multi-start mitigates local minima but is not a proof of global optimality."
+}

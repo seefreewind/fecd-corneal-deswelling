@@ -1,0 +1,19 @@
+{
+  "table1_model_priors_and_provenance": {
+    "rows": 61,
+    "CSV_MD_TeX_numeric_parity": true
+  },
+  "table2_regime_thresholds_and_heterogeneity": {
+    "rows": 53,
+    "CSV_MD_TeX_numeric_parity": true
+  },
+  "table3_clinical_alignment_and_confounding": {
+    "rows": 42,
+    "CSV_MD_TeX_numeric_parity": true
+  },
+  "table4_sobol_and_identifiability_summary": {
+    "rows": 48,
+    "CSV_MD_TeX_numeric_parity": true
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,1415 @@
+{
+  "code_prior_signature": "62ca18ac949e3eec22da76be182cae169f5e1dcd0db43e1b02362ae0c3b39c86",
+  "complete": true,
+  "result": {
+    "width_grid": [
+      {
+        "delta": 0.04,
+        "N": 80,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.04,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.8804984853877786e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.869970846541673e-12
+          }
+        ],
+        "H_max_m": 0.000590541666448303,
+        "overnight8h_m": 5.880454819898499e-05,
+        "thinning1h_m": 2.8233691472545467e-05,
+        "thinning4h_m": 5.5314389181880075e-05,
+        "four_hour_fraction": 0.940648145016015,
+        "equivalent_PRPH_percent_h": 50.64188400878105,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5840563069646406,
+        "delta_w_morning": -0.7462767422396661,
+        "Psi_morning_Pa": -1643.6997885443513,
+        "Psi_bedtime_Pa": -5965.5036099725685,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6555.140270738815,
+          "tau_endo_s": 6276.018470100908,
+          "tau_epi_s": 43211.9304498751,
+          "tau_tear_s": null,
+          "D1": 1.0444743434022141,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45343.77708255839,
+            "tau_endo_s": 43413.01188390901,
+            "tau_epi_s": 298909.26215150463,
+            "tau_tear_s": null,
+            "D1": 1.0444743434022143,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.890025987805863e-05,
+          "C_theta_eff_Pa_inverse": 0.00033825706111700865,
+          "D1_local_min": 0.9202108701070107,
+          "D1_local_max": 1.0811750164193454
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6128.2627325190815,
+          "tau_endo_s": 3811.3423067966273,
+          "tau_epi_s": 26242.02899761612,
+          "tau_tear_s": null,
+          "D1": 1.6079014266419405,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37586.190538932526,
+            "tau_endo_s": 23375.929591299813,
+            "tau_epi_s": 160949.0234155069,
+            "tau_tear_s": null,
+            "D1": 1.6079014266419407,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.3332778913260455e-05,
+          "C_theta_eff_Pa_inverse": 0.00020443839210381283,
+          "D1_local_min": 1.3848666926170703,
+          "D1_local_max": 1.8175036687911956
+        }
+      },
+      {
+        "delta": 0.04,
+        "N": 160,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.04,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.880485154451435e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.855966857600981e-12
+          }
+        ],
+        "H_max_m": 0.0005905417250041651,
+        "overnight8h_m": 5.8804415022029196e-05,
+        "thinning1h_m": 2.8234059693398907e-05,
+        "thinning4h_m": 5.5314514777392906e-05,
+        "four_hour_fraction": 0.9406524111611533,
+        "equivalent_PRPH_percent_h": 50.642770984270946,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5840477764041192,
+        "delta_w_morning": -0.7462768627290481,
+        "Psi_morning_Pa": -1643.697963654649,
+        "Psi_bedtime_Pa": -5965.501696653625,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6555.141098013012,
+          "tau_endo_s": 6276.021703661961,
+          "tau_epi_s": 43211.95271373809,
+          "tau_tear_s": null,
+          "D1": 1.044473937078355,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45343.78968953359,
+            "tau_endo_s": 43413.04084271465,
+            "tau_epi_s": 298909.46154000243,
+            "tau_tear_s": null,
+            "D1": 1.044473937078355,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.890027976067448e-05,
+          "C_theta_eff_Pa_inverse": 0.0003382572500078591,
+          "D1_local_min": 0.919421485643692,
+          "D1_local_max": 1.0813499480450415
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6128.269006622016,
+          "tau_endo_s": 3811.3504377810523,
+          "tau_epi_s": 26242.08498144331,
+          "tau_tear_s": null,
+          "D1": 1.6078996425712722,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37586.24540562838,
+            "tau_endo_s": 23375.989651644148,
+            "tau_epi_s": 160949.43694574657,
+            "tau_tear_s": null,
+            "D1": 1.6078996425712722,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.3332836716239065e-05,
+          "C_theta_eff_Pa_inverse": 0.00020443883575092808,
+          "D1_local_min": 1.3832065119709755,
+          "D1_local_max": 1.819544712690896
+        }
+      },
+      {
+        "delta": 0.02,
+        "N": 80,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.02,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.876840214439228e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.7954781341958426e-12
+          }
+        ],
+        "H_max_m": 0.0005902580069508759,
+        "overnight8h_m": 5.876797064156998e-05,
+        "thinning1h_m": 2.8233344286113628e-05,
+        "thinning4h_m": 5.52892807135618e-05,
+        "four_hour_fraction": 0.9408063628872783,
+        "equivalent_PRPH_percent_h": 50.67481118051831,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5836755591690046,
+        "delta_w_morning": -0.7462701349271121,
+        "Psi_morning_Pa": -1643.647515537115,
+        "Psi_bedtime_Pa": -5965.2434310805775,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6552.269458050716,
+          "tau_endo_s": 6275.871206457254,
+          "tau_epi_s": 43210.91650347617,
+          "tau_tear_s": null,
+          "D1": 1.0440414155263535,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45300.244995072775,
+            "tau_endo_s": 43389.31801113909,
+            "tau_epi_s": 298746.1240111216,
+            "tau_tear_s": null,
+            "D1": 1.0440414155263538,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.8924858149762684e-05,
+          "C_theta_eff_Pa_inverse": 0.00033825044508971986,
+          "D1_local_min": 0.9163529130314566,
+          "D1_local_max": 1.0749388541695344
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.185146655068,
+          "tau_endo_s": 3812.4893441774343,
+          "tau_epi_s": 26249.926632041348,
+          "tau_tear_s": null,
+          "D1": 1.6076596137942711,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37572.076152576905,
+            "tau_endo_s": 23370.6661722392,
+            "tau_epi_s": 160912.7834809912,
+            "tau_tear_s": null,
+            "D1": 1.6076596137942711,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.3359974237521016e-05,
+          "C_theta_eff_Pa_inverse": 0.00020449757390412227,
+          "D1_local_min": 1.3769136804790258,
+          "D1_local_max": 1.8070384373227373
+        }
+      },
+      {
+        "delta": 0.02,
+        "N": 160,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.02,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.876826914272433e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.7776471284267115e-12
+          }
+        ],
+        "H_max_m": 0.0005902580653169026,
+        "overnight8h_m": 5.876783776746601e-05,
+        "thinning1h_m": 2.8233713949939437e-05,
+        "thinning4h_m": 5.5289406966318425e-05,
+        "four_hour_fraction": 0.9408106383816413,
+        "equivalent_PRPH_percent_h": 50.67570188131574,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5836670241402208,
+        "delta_w_morning": -0.7462702555173615,
+        "Psi_morning_Pa": -1643.6456875971294,
+        "Psi_bedtime_Pa": -5965.241521256591,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6552.270287550617,
+          "tau_endo_s": 6275.874445121906,
+          "tau_epi_s": 43210.9388024787,
+          "tau_tear_s": null,
+          "D1": 1.0440410089216405,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45300.25759156018,
+            "tau_endo_s": 43389.34697435831,
+            "tau_epi_s": 298746.323430008,
+            "tau_tear_s": null,
+            "D1": 1.0440410089216403,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.892487809719858e-05,
+          "C_theta_eff_Pa_inverse": 0.00033825063423433373,
+          "D1_local_min": 0.914201681654619,
+          "D1_local_max": 1.0751119348021818
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.191428586287,
+          "tau_endo_s": 3812.4974744943743,
+          "tau_epi_s": 26249.98261127274,
+          "tau_tear_s": null,
+          "D1": 1.607657833110869,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37572.13112827041,
+            "tau_endo_s": 23370.72625433432,
+            "tau_epi_s": 160913.1971609904,
+            "tau_tear_s": null,
+            "D1": 1.607657833110869,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.336003208779322e-05,
+          "C_theta_eff_Pa_inverse": 0.00020449801815620186,
+          "D1_local_min": 1.3752716274916112,
+          "D1_local_max": 1.8090571700415108
+        }
+      },
+      {
+        "delta": 0.01,
+        "N": 80,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.8750677946624286e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.758652665306286e-12
+          }
+        ],
+        "H_max_m": 0.000590117865820893,
+        "overnight8h_m": 5.8750249047457236e-05,
+        "thinning1h_m": 2.823344464258047e-05,
+        "thinning4h_m": 5.5277318059989e-05,
+        "four_hour_fraction": 0.9408865316526084,
+        "equivalent_PRPH_percent_h": 50.691520533076684,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.583465932526244,
+        "delta_w_morning": -0.7462662107029558,
+        "Psi_morning_Pa": -1643.6244714107572,
+        "Psi_bedtime_Pa": -5965.114971990592,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6550.7961723553435,
+          "tau_endo_s": 6275.8042871753405,
+          "tau_epi_s": 43210.45574776463,
+          "tau_tear_s": null,
+          "D1": 1.043817791727819,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45278.33314240361,
+            "tau_endo_s": 43377.62155543922,
+            "tau_epi_s": 298665.5910374503,
+            "tau_tear_s": null,
+            "D1": 1.043817791727819,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.8937065921428976e-05,
+          "C_theta_eff_Pa_inverse": 0.0003382472474342824,
+          "D1_local_min": 0.9181693184312392,
+          "D1_local_max": 1.0718486421325737
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.6312207306055,
+          "tau_endo_s": 3813.0499806141593,
+          "tau_epi_s": 26253.786751769618,
+          "tau_tear_s": null,
+          "D1": 1.6075402242021806,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37565.193743456846,
+            "tau_endo_s": 23368.12054709262,
+            "tau_epi_s": 160895.2562258836,
+            "tau_tear_s": null,
+            "D1": 1.6075402242021801,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.337339165801781e-05,
+          "C_theta_eff_Pa_inverse": 0.00020452746313183207,
+          "D1_local_min": 1.3729714795215113,
+          "D1_local_max": 1.8018512054369333
+        }
+      },
+      {
+        "delta": 0.01,
+        "N": 160,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.875056936204752e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.738224453232966e-12
+          }
+        ],
+        "H_max_m": 0.0005901163653902327,
+        "overnight8h_m": 5.8750140588519116e-05,
+        "thinning1h_m": 2.8233824274956788e-05,
+        "thinning4h_m": 5.527746910720182e-05,
+        "four_hour_fraction": 0.9408908396383323,
+        "equivalent_PRPH_percent_h": 50.69241891561524,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5834562627680885,
+        "delta_w_morning": -0.746266706368738,
+        "Psi_morning_Pa": -1643.6212477548872,
+        "Psi_bedtime_Pa": -5965.125686382226,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6550.8482007759585,
+          "tau_endo_s": 6275.807869419451,
+          "tau_epi_s": 43210.48041239622,
+          "tau_tear_s": null,
+          "D1": 1.043825486228907,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45278.56830466355,
+            "tau_endo_s": 43377.52708859816,
+            "tau_epi_s": 298664.9406100201,
+            "tau_tear_s": null,
+            "D1": 1.043825486228907,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.893723017952636e-05,
+          "C_theta_eff_Pa_inverse": 0.00033824745306451474,
+          "D1_local_min": 0.9120604775272917,
+          "D1_local_max": 1.0720177665026986
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.681603277734,
+          "tau_endo_s": 3813.057751931579,
+          "tau_epi_s": 26253.84025920103,
+          "tau_tear_s": null,
+          "D1": 1.6075501610676168,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37565.40011498474,
+            "tau_endo_s": 23368.10447646408,
+            "tau_epi_s": 160895.14557565431,
+            "tau_tear_s": null,
+            "D1": 1.6075501610676173,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.337355648385162e-05,
+          "C_theta_eff_Pa_inverse": 0.0002045279157575723,
+          "D1_local_min": 1.3713333748818393,
+          "D1_local_max": 1.8038558005244782
+        }
+      },
+      {
+        "delta": 0.005,
+        "N": 80,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.005,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.874148637329002e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.740279016349826e-12
+          }
+        ],
+        "H_max_m": 0.0005900929673747035,
+        "overnight8h_m": 5.874105879032326e-05,
+        "thinning1h_m": 2.8233435130882944e-05,
+        "thinning4h_m": 5.5271060257287515e-05,
+        "four_hour_fraction": 0.9409272048462398,
+        "equivalent_PRPH_percent_h": 50.70000443304183,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5833722183097938,
+        "delta_w_morning": -0.746260136046307,
+        "Psi_morning_Pa": -1643.6284084438503,
+        "Psi_bedtime_Pa": -5964.835371812554,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6549.508183580586,
+          "tau_endo_s": 6275.768706636276,
+          "tau_epi_s": 43210.21076700387,
+          "tau_tear_s": null,
+          "D1": 1.0436184776304527,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45267.37514170658,
+            "tau_endo_s": 43375.40596683056,
+            "tau_epi_s": 298650.3361650629,
+            "tau_tear_s": null,
+            "D1": 1.043618477630453,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.893905075729428e-05,
+          "C_theta_eff_Pa_inverse": 0.00033824560678666745,
+          "D1_local_min": 0.9313878666086206,
+          "D1_local_max": 1.0703987249543652
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.101056401955,
+          "tau_endo_s": 3813.335970805341,
+          "tau_epi_s": 26255.75586456136,
+          "tau_tear_s": null,
+          "D1": 1.6072806338927295,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37560.58914119127,
+            "tau_endo_s": 23369.02986892958,
+            "tau_epi_s": 160901.5171303348,
+            "tau_tear_s": null,
+            "D1": 1.6072806338927295,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.337698733893037e-05,
+          "C_theta_eff_Pa_inverse": 0.00020454211746090184,
+          "D1_local_min": 1.371146342285196,
+          "D1_local_max": 1.799390183375956
+        }
+      },
+      {
+        "delta": 0.005,
+        "N": 160,
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.005,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.8741839669333045e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.7185384859669295e-12
+          }
+        ],
+        "H_max_m": 0.0005900453956042172,
+        "overnight8h_m": 5.8741412199925735e-05,
+        "thinning1h_m": 2.8233931367334614e-05,
+        "thinning4h_m": 5.527162197125756e-05,
+        "four_hour_fraction": 0.9409311063741745,
+        "equivalent_PRPH_percent_h": 50.700818471354395,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5833464728248009,
+        "delta_w_morning": -0.7462646908323696,
+        "Psi_morning_Pa": -1643.6101664187872,
+        "Psi_bedtime_Pa": -5965.062924962881,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6550.1155717573365,
+          "tau_endo_s": 6275.776017282812,
+          "tau_epi_s": 43210.26110260296,
+          "tau_tear_s": null,
+          "D1": 1.0437140448797126,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45267.557463634854,
+            "tau_endo_s": 43371.609001248915,
+            "tau_epi_s": 298624.1931233531,
+            "tau_tear_s": null,
+            "D1": 1.0437140448797124,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.894343074461781e-05,
+          "C_theta_eff_Pa_inverse": 0.00033824587359227435,
+          "D1_local_min": 0.9134241856097095,
+          "D1_local_max": 1.070476512108538
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.904888493488,
+          "tau_endo_s": 3813.3350196253523,
+          "tau_epi_s": 26255.749315453242,
+          "tau_tear_s": null,
+          "D1": 1.607491829840781,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37561.92899831369,
+            "tau_endo_s": 23366.793100300933,
+            "tau_epi_s": 160886.1164283015,
+            "tau_tear_s": null,
+            "D1": 1.6074918298407814,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.338031287024789e-05,
+          "C_theta_eff_Pa_inverse": 0.00020454296841168352,
+          "D1_local_min": 1.3693714434746094,
+          "D1_local_max": 1.8012632784978222
+        }
+      }
+    ],
+    "contrast_grid": [
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 1.0,
+          "rho_k": 1.0,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.908087132170813e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 9.745470706465365e-12
+          }
+        ],
+        "H_max_m": 0.0005966693855552416,
+        "overnight8h_m": 5.9080458856606774e-05,
+        "thinning1h_m": 2.8343898196758733e-05,
+        "thinning4h_m": 5.55972174639789e-05,
+        "four_hour_fraction": 0.9410424113143402,
+        "equivalent_PRPH_percent_h": 50.72405880896882,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.584160407368911,
+        "delta_w_morning": -0.05280264075491381,
+        "Psi_morning_Pa": -1645.5929883768615,
+        "Psi_bedtime_Pa": -5958.768485445096,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6537.760390217498,
+          "tau_endo_s": 6279.6743873764335,
+          "tau_epi_s": 43237.10233931314,
+          "tau_tear_s": null,
+          "D1": 1.0410986281963721,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45696.97735453667,
+            "tau_endo_s": 43893.03387490134,
+            "tau_epi_s": 302214.33159768133,
+            "tau_tear_s": null,
+            "D1": 1.041098628196372,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.837878488007742e-05,
+          "C_theta_eff_Pa_inverse": 0.0003381531449841574,
+          "D1_local_min": 1.0135264006900333,
+          "D1_local_max": 1.0681822272533028
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6093.807377151184,
+          "tau_endo_s": 3804.699684333825,
+          "tau_epi_s": 26196.292908527976,
+          "tau_tear_s": null,
+          "D1": 1.6016526619020561,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 38055.1972512591,
+            "tau_endo_s": 23759.95629793187,
+            "tau_epi_s": 163593.14172346532,
+            "tau_tear_s": null,
+            "D1": 1.6016526619020561,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.2874105531947605e-05,
+          "C_theta_eff_Pa_inverse": 0.0002052953913784231,
+          "D1_local_min": 1.3307021690279721,
+          "D1_local_max": 1.922281681628549
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 1.0,
+          "rho_k": 0.5,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.559967515898778e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 7.705919236045133e-13
+          }
+        ],
+        "H_max_m": 0.0005963217759227031,
+        "overnight8h_m": 5.559946155712849e-05,
+        "thinning1h_m": 2.7712866001341433e-05,
+        "thinning4h_m": 5.279251049614326e-05,
+        "four_hour_fraction": 0.9495147797771192,
+        "equivalent_PRPH_percent_h": 52.59861145878375,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5789383902506228,
+        "delta_w_morning": -0.0536812498304462,
+        "Psi_morning_Pa": -1637.6935919644948,
+        "Psi_bedtime_Pa": -5958.7856266351055,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6510.668117171407,
+          "tau_endo_s": 6260.993867804259,
+          "tau_epi_s": 43108.48236848834,
+          "tau_tear_s": null,
+          "D1": 1.039877734212621,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45478.47723678757,
+            "tau_endo_s": 43734.44659936214,
+            "tau_epi_s": 301122.4192087229,
+            "tau_tear_s": null,
+            "D1": 1.039877734212621,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.826564466929213e-05,
+          "C_theta_eff_Pa_inverse": 0.00033714635470697736,
+          "D1_local_min": 0.7826481709958496,
+          "D1_local_max": 1.5570220292545658
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6256.738416920428,
+          "tau_endo_s": 3906.4197261796207,
+          "tau_epi_s": 26896.660409761324,
+          "tau_tear_s": null,
+          "D1": 1.6016554429596226,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 39315.79331288726,
+            "tau_endo_s": 24546.97324927607,
+            "tau_epi_s": 169011.94696222866,
+            "tau_tear_s": null,
+            "D1": 1.6016554429596221,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.353682440105174e-05,
+          "C_theta_eff_Pa_inverse": 0.00021073709154222954,
+          "D1_local_min": 1.0067979632487043,
+          "D1_local_max": 2.9078281603658436
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 1.0,
+          "rho_k": 0.25,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.205889261538949e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 1.2478569609911117e-12
+          }
+        ],
+        "H_max_m": 0.0005959407219723826,
+        "overnight8h_m": 5.2058797353906434e-05,
+        "thinning1h_m": 2.7022717699689528e-05,
+        "thinning4h_m": 4.9861800686827715e-05,
+        "four_hour_fraction": 0.9577977829156697,
+        "equivalent_PRPH_percent_h": 54.67541703780453,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5734190689620345,
+        "delta_w_morning": -0.05432036820359443,
+        "Psi_morning_Pa": -1631.233367812894,
+        "Psi_bedtime_Pa": -5958.7953554429805,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6482.801110899263,
+          "tau_endo_s": 6240.61356717945,
+          "tau_epi_s": 42968.1589871372,
+          "tau_tear_s": null,
+          "D1": 1.0388082904209168,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45252.12515294416,
+            "tau_endo_s": 43561.57490291915,
+            "tau_epi_s": 299932.15506927937,
+            "tau_tear_s": null,
+            "D1": 1.0388082904209168,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.814220524724683e-05,
+          "C_theta_eff_Pa_inverse": 0.0003360487325956144,
+          "D1_local_min": 0.5292479801294987,
+          "D1_local_max": 2.1042561041427157
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6426.864446857697,
+          "tau_endo_s": 4012.6335159174037,
+          "tau_epi_s": 27627.968470250973,
+          "tau_tear_s": null,
+          "D1": 1.601657470427705,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 40640.90556242743,
+            "tau_endo_s": 25374.280277027476,
+            "tau_epi_s": 174708.15928445148,
+            "tau_tear_s": null,
+            "D1": 1.6016574704277051,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.4227618692363145e-05,
+          "C_theta_eff_Pa_inverse": 0.00021644169258669085,
+          "D1_local_min": 0.6806682050673748,
+          "D1_local_max": 3.930470430034452
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 1.0,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 6.292470043307798e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 1.2289332529044628e-11
+          }
+        ],
+        "H_max_m": 0.0005905064746681372,
+        "overnight8h_m": 6.292378152081453e-05,
+        "thinning1h_m": 2.886429188519318e-05,
+        "thinning4h_m": 5.8504981805175375e-05,
+        "four_hour_fraction": 0.9297753630052024,
+        "equivalent_PRPH_percent_h": 48.52191582006584,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5831056094393856,
+        "delta_w_morning": -0.7489584060303627,
+        "Psi_morning_Pa": -1639.8713650189268,
+        "Psi_bedtime_Pa": -6150.506349402618,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 7137.846300868917,
+          "tau_endo_s": 6296.944910959311,
+          "tau_epi_s": 43356.014141031315,
+          "tau_tear_s": null,
+          "D1": 1.1335411698530327,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 49374.601639115535,
+            "tau_endo_s": 43557.837114568254,
+            "tau_epi_s": 299906.41947735514,
+            "tau_tear_s": null,
+            "D1": 1.1335411698530324,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.906651379709762e-05,
+          "C_theta_eff_Pa_inverse": 0.0003394076406852504,
+          "D1_local_min": 0.6815880231334155,
+          "D1_local_max": 1.4294375000062303
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6590.147057730614,
+          "tau_endo_s": 3696.460135906042,
+          "tau_epi_s": 25451.03700132029,
+          "tau_tear_s": null,
+          "D1": 1.7828264922205899,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 40073.133318401844,
+            "tau_endo_s": 22477.30415341146,
+            "tau_epi_s": 154761.76630217728,
+            "tau_tear_s": null,
+            "D1": 1.7828264922205896,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.2610159525377155e-05,
+          "C_theta_eff_Pa_inverse": 0.0001982947055273753,
+          "D1_local_min": 1.1372301786165908,
+          "D1_local_max": 2.48648119097803
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.5,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.875056579390532e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 7.2698138741528195e-12
+          }
+        ],
+        "H_max_m": 0.0005901163623536791,
+        "overnight8h_m": 5.875013754059197e-05,
+        "thinning1h_m": 2.8233824563517846e-05,
+        "thinning4h_m": 5.527748335613892e-05,
+        "four_hour_fraction": 0.9408911309858006,
+        "equivalent_PRPH_percent_h": 50.69247967466417,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5834562601825929,
+        "delta_w_morning": -0.7462666974533985,
+        "Psi_morning_Pa": -1643.621370462342,
+        "Psi_bedtime_Pa": -5965.125685489441,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6550.848166142441,
+          "tau_endo_s": 6275.80770618669,
+          "tau_epi_s": 43210.479288498515,
+          "tau_tear_s": null,
+          "D1": 1.0438255078600667,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 45278.56780355029,
+            "tau_endo_s": 43377.52570961339,
+            "tau_epi_s": 298664.9311153708,
+            "tau_tear_s": null,
+            "D1": 1.0438255078600667,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.893722918256988e-05,
+          "C_theta_eff_Pa_inverse": 0.0003382474442184606,
+          "D1_local_min": 0.9120604975088695,
+          "D1_local_max": 1.072017783275227
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6129.681603316239,
+          "tau_endo_s": 3813.057752298873,
+          "tau_epi_s": 26253.840261729943,
+          "tau_tear_s": null,
+          "D1": 1.607550160922867,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 37565.40011611655,
+            "tau_endo_s": 23368.104479272293,
+            "tau_epi_s": 160895.14559498956,
+            "tau_tear_s": null,
+            "D1": 1.6075501609228673,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.337355648627534e-05,
+          "C_theta_eff_Pa_inverse": 0.00020452791577730344,
+          "D1_local_min": 1.3713333748000776,
+          "D1_local_max": 1.8038558003673157
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 2.0,
+          "rho_k": 0.25,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.434938861485631e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 2.5936656902064703e-11
+          }
+        ],
+        "H_max_m": 0.0005896610733716965,
+        "overnight8h_m": 5.434921894262659e-05,
+        "thinning1h_m": 2.7487924312638123e-05,
+        "thinning4h_m": 5.174738868760141e-05,
+        "four_hour_fraction": 0.9521275502087383,
+        "equivalent_PRPH_percent_h": 53.22417962544588,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5841030034786882,
+        "delta_w_morning": -0.7430494554428253,
+        "Psi_morning_Pa": -1650.131853899301,
+        "Psi_bedtime_Pa": -5778.857878288737,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 5964.479658812458,
+          "tau_endo_s": 6251.284324571888,
+          "tau_epi_s": 43041.62977574086,
+          "tau_tear_s": null,
+          "D1": 0.9541206813083052,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 41187.901283621424,
+            "tau_endo_s": 43168.43989498679,
+            "tau_epi_s": 297225.3238671221,
+            "tau_tear_s": null,
+            "D1": 0.9541206813083053,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 4.878724133409753e-05,
+          "C_theta_eff_Pa_inverse": 0.00033690182462104475,
+          "D1_local_min": 0.6807433906081636,
+          "D1_local_max": 1.4079825938887203
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 5664.580952847575,
+          "tau_endo_s": 3939.9284954623618,
+          "tau_epi_s": 27127.376526134292,
+          "tau_tear_s": null,
+          "D1": 1.4377369943062432,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 35002.9419811287,
+            "tau_endo_s": 24345.858887785533,
+            "tau_epi_s": 167627.22512901513,
+            "tau_tear_s": null,
+            "D1": 1.4377369943062428,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.4202757806480994e-05,
+          "C_theta_eff_Pa_inverse": 0.0002113478749902978,
+          "D1_local_min": 0.9334418319845478,
+          "D1_local_max": 2.3867908243006997
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 4.0,
+          "rho_k": 1.0,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 7.005313294247521e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 6.732762492054484e-11
+          }
+        ],
+        "H_max_m": 0.0005710108775037995,
+        "overnight8h_m": 7.004974170373205e-05,
+        "thinning1h_m": 2.950815083138062e-05,
+        "thinning4h_m": 6.347485794704608e-05,
+        "four_hour_fraction": 0.9061397858611137,
+        "equivalent_PRPH_percent_h": 44.64964824705149,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5713498393910088,
+        "delta_w_morning": -1.4531566622226153,
+        "Psi_morning_Pa": -1611.7879985568197,
+        "Psi_bedtime_Pa": -6878.951008511412,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 9288.697515540249,
+          "tau_endo_s": 6323.122842789278,
+          "tau_epi_s": 43536.255638876995,
+          "tau_tear_s": null,
+          "D1": 1.469004753898279,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 62019.179915342545,
+            "tau_endo_s": 42218.501846752406,
+            "tau_epi_s": 290684.7668137051,
+            "tau_tear_s": null,
+            "D1": 1.4690047538982787,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 5.111946080382261e-05,
+          "C_theta_eff_Pa_inverse": 0.00034131664116130713,
+          "D1_local_min": 0.5079128146046283,
+          "D1_local_max": 2.2094798855331397
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 8906.841700985313,
+          "tau_endo_s": 3507.7155092974435,
+          "tau_epi_s": 24151.483834506987,
+          "tau_tear_s": null,
+          "D1": 2.5392143910693754,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 50682.16597527601,
+            "tau_endo_s": 19959.782109588432,
+            "tau_epi_s": 137428.00796765805,
+            "tau_tear_s": null,
+            "D1": 2.539214391069376,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.2777928869922664e-05,
+          "C_theta_eff_Pa_inverse": 0.00018651464650229908,
+          "D1_local_min": 0.8826664002975435,
+          "D1_local_max": 4.724393675121169
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 4.0,
+          "rho_k": 0.5,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 6.477017075236582e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 2.263301297680126e-11
+          }
+        ],
+        "H_max_m": 0.0005706219560110559,
+        "overnight8h_m": 6.476863498369929e-05,
+        "thinning1h_m": 2.8931472218107985e-05,
+        "thinning4h_m": 5.9703063421579004e-05,
+        "four_hour_fraction": 0.9217897433936169,
+        "equivalent_PRPH_percent_h": 47.11701906513957,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.576010728779876,
+        "delta_w_morning": -1.447334749807017,
+        "Psi_morning_Pa": -1622.9875553376357,
+        "Psi_bedtime_Pa": -6459.274763048495,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 7955.661325910947,
+          "tau_endo_s": 6301.790487464251,
+          "tau_epi_s": 43389.37712680303,
+          "tau_tear_s": null,
+          "D1": 1.2624445928084465,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 53065.78090613828,
+            "tau_endo_s": 42034.1464555586,
+            "tau_epi_s": 289415.4346120428,
+            "tau_tear_s": null,
+            "D1": 1.2624445928084465,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 5.098516782207949e-05,
+          "C_theta_eff_Pa_inverse": 0.00034008080966158597,
+          "D1_local_min": 0.7433726711681159,
+          "D1_local_max": 1.653777128840001
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 7619.715851869889,
+          "tau_endo_s": 3646.539233158463,
+          "tau_epi_s": 25107.319310271385,
+          "tau_tear_s": null,
+          "D1": 2.0895746253277094,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 43866.52403464078,
+            "tau_endo_s": 20993.040163742015,
+            "tau_epi_s": 144542.24375035486,
+            "tau_tear_s": null,
+            "D1": 2.08957462532771,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.370827078942689e-05,
+          "C_theta_eff_Pa_inverse": 0.00019405771809557807,
+          "D1_local_min": 1.2192641365350412,
+          "D1_local_max": 3.2213729570477225
+        }
+      },
+      {
+        "status": "PERIODIC",
+        "mechanism": {
+          "gP": 0.6,
+          "gk": 1.0,
+          "gA": 1.0,
+          "rho_A": 4.0,
+          "rho_k": 0.25,
+          "delta": 0.01,
+          "delta_C_open": 8.0,
+          "Ln_factor": 1.0
+        },
+        "history": [
+          {
+            "day": 1,
+            "same_phase_error_m": null
+          },
+          {
+            "day": 2,
+            "same_phase_error_m": 5.8849948664020635e-05
+          },
+          {
+            "day": 3,
+            "same_phase_error_m": 1.1542975342920814e-11
+          }
+        ],
+        "H_max_m": 0.0005700914756109486,
+        "overnight8h_m": 5.8849430582829623e-05,
+        "thinning1h_m": 2.8152176596199182e-05,
+        "thinning4h_m": 5.525139494086211e-05,
+        "four_hour_fraction": 0.9388603151069859,
+        "equivalent_PRPH_percent_h": 50.27431219158769,
+        "PRPH_definition": "100*[1-(1-thinning4/overnight8h)^(1/4)]; simulation only",
+        "posterior_night_fraction": 0.5818536991971033,
+        "delta_w_morning": -1.4401139321677023,
+        "Psi_morning_Pa": -1640.6685172832113,
+        "Psi_bedtime_Pa": -6026.605288066685,
+        "morning_decompensated": false,
+        "persistent_cyclic_decompensated": false,
+        "scales_morning": {
+          "tau_stroma_s": 6627.564081208571,
+          "tau_endo_s": 6272.954193958395,
+          "tau_epi_s": 43190.832155123375,
+          "tau_tear_s": null,
+          "D1": 1.0565299659914156,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 44148.93288004758,
+            "tau_endo_s": 41786.73042995005,
+            "tau_epi_s": 287711.91443572164,
+            "tau_tear_s": null,
+            "D1": 1.0565299659914158,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 5.0803780728533494e-05,
+          "C_theta_eff_Pa_inverse": 0.0003384248990962105,
+          "D1_local_min": 0.6411361584810197,
+          "D1_local_max": 1.1059367147281818
+        },
+        "scales_bedtime": {
+          "tau_stroma_s": 6341.621331035635,
+          "tau_endo_s": 3808.863052335827,
+          "tau_epi_s": 26224.958721000774,
+          "tau_tear_s": null,
+          "D1": 1.66496438540802,
+          "D2": null,
+          "legacy_Ctheta_scales": {
+            "tau_stroma_s": 36987.9466776371,
+            "tau_endo_s": 22215.45818145098,
+            "tau_epi_s": 152958.8923968756,
+            "tau_tear_s": null,
+            "D1": 1.6649643854080198,
+            "D2": null
+          },
+          "C_epsilon_eff_Pa_inverse": 3.4796088356095515e-05,
+          "C_theta_eff_Pa_inverse": 0.000202950601040606,
+          "D1_local_min": 1.0159007390063004,
+          "D1_local_max": 1.9532509597835286
+        }
+      }
+    ],
+    "recommended": {
+      "delta": 0.01,
+      "N": 160,
+      "changes": {
+        "H_max_m": {
+          "width_absolute_change": 7.096978601550761e-08,
+          "grid_absolute_change": 1.5004306602511494e-09
+        },
+        "thinning4h_m": {
+          "width_absolute_change": 5.847135944262588e-09,
+          "grid_absolute_change": 1.5104721282337835e-10
+        },
+        "delta_w_morning": {
+          "width_absolute_change": 2.0155363684715155e-06,
+          "grid_absolute_change": 4.956657821963972e-07
+        }
+      },
+      "pass": true,
+      "meaning": "Resolved smooth mechanism hypothesis; not a literature-estimated layer width."
+    }
+  },
+  "physics_dependency_signature": "677b43da785550e4f21835ac9985f6be2ec46ba59ced22cc98d36b35b4f0cdfc",
+  "physics_dependency_files": [
+    "src/cornea_model/constitutive.py",
+    "src/cornea_model/transient.py",
+    "src/cornea_model/mechanisms.py",
+    "src/cornea_model/phase2_scans.py",
+    "data/parameters_prior.json"
+  ],
+  "signature_note": "Canonical signature covers the unchanged modules used by these forward scans; the earlier aggregate including unrelated identifiability metadata remains preserved in code_prior_signature."
+}

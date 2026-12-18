@@ -1,0 +1,43 @@
+{
+  "scope": "PHYSIOLOGICAL_UNCERTAINTY_ENVELOPE",
+  "prior_immutable": true,
+  "alpha_Le": [
+    1,
+    0.5,
+    0.25,
+    0.1
+  ],
+  "pulse_MPa": [
+    0.05,
+    0.1,
+    0.15,
+    0.2
+  ],
+  "half_life_min": [
+    0.5,
+    1,
+    2,
+    5,
+    10
+  ],
+  "source": "User-authorized mechanism assumptions; not empirically verified human/rabbit ratios",
+  "species": "reference-cornea model; no validated interspecies conversion",
+  "rho_b": [
+    1,
+    1.5,
+    2,
+    3
+  ],
+  "wr": 3.45,
+  "safe_sobol_pulse_MPa": 0.1,
+  "sobol_seeds": [
+    20261217,
+    20261218,
+    20261219,
+    20261220
+  ],
+  "N_pairs": 256,
+  "nested_N": 128,
+  "CI": "Student t df=3 over four independent randomized QMC estimates; not distribution-free rigorous coverage",
+  "dose_minimum_hydration_window": "0-60min for refined equal-impulse; original 4h minima archived"
+}

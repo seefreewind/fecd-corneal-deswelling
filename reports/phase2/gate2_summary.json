@@ -1,0 +1,47 @@
+{
+  "gate": "Phase2/Gate2",
+  "physical_prior_sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511",
+  "quality": {
+    "pytest_passed": 56,
+    "pytest_pass": true,
+    "ruff_pass": true,
+    "prior_unchanged": true,
+    "M2_convergence_pass": true,
+    "M3_all_periodic": true,
+    "profile_truth_recovered": true,
+    "profile_optimizers_pass": true,
+    "profile_no_unresolved_lower_trial": true
+  },
+  "numerical_required_checks_pass": true,
+  "profile_all_optimizer_success": true,
+  "scope": "Forward mechanism study and expected synthetic-data likelihood only",
+  "M4_primary_valid": 136,
+  "M4_primary_invalid": 179,
+  "M4_combined_region_counts": {
+    "stroma__detectable5um": 114,
+    "INVALID_STATE": 183,
+    "membrane_or_mixed__detectable5um": 88,
+    "stroma__below5um": 41,
+    "membrane_or_mixed__below5um": 24
+  },
+  "scientific_limitations": [
+    "No persistent threshold in the specified interval under fixed open drive",
+    "D1 cutoff classes agree with frozen eigen sensitivity in only 52/90 grid points",
+    "Primary valid S1 responses already exceed 5um; EDEMAS nonbenefit is not explained",
+    "High-dose/long-retention positive-boundary-hydration failures retained",
+    "Practical synthetic identifiability depends on known nuisance quantities",
+    "Sobol N64 is preliminary; uncertainty and nested differences retained"
+  ],
+  "phase3_authorized": false,
+  "environment": {
+    "UTC": "2026-12-17T03:45:19.452727+00:00",
+    "python": "3.14.8 (main, Sep 30 2026, 17:55:09) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "executable": "/Volumes/硬盘2/角膜水肿力学建模评估/.venv/bin/python",
+    "platform": "macOS-26.4-arm64-arm-64bit-Mach-O",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pytest": "9.2.0",
+    "ruff": "0.17.7",
+    "matplotlib": "3.11.2"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "review_pass": true,
+  "review_method": "Visual inspection of all five final PNG previews; corresponding SVG parsed and PDF files checked; 300 DPI metadata verified",
+  "observations": [
+    "Axes, units and A/B/C (or A\u2013F) panel labels readable; no clipped text or overlapping text detected",
+    "Figure3: verified S2 0/5/10/15/20min; matched nonrandom observations distinguished from synthetic same-eye effects",
+    "Figure4: 2h/9% anchor and sensitivity bands identified",
+    "Figure5: final N512 and source-protocol FIM; error bars use eight-repeat t7 intervals"
+  ],
+  "PNG_sha256": {
+    "figures/fig1_model_and_validation.png": "47eb27d86eb49581535f1adf436a892fe6c81bd2c48942f4cd2852907be4582f",
+    "figures/fig2_internal_regimes_and_heterogeneity.png": "5e187367e5a8523f695d64fb4ea0cf027de12fc3db859ca102d86d9ad7e106b4",
+    "figures/fig3_hypertonic_regime_and_paradox.png": "dc5304a1946d730c110dc24c6cbc8beb151c743e49f85f93d1d1bb35820f620f",
+    "figures/fig4_clinical_cohort_mapping.png": "3825c158022269da45db08d6bc4cfa4b79612d9a6a9911baaa71d7f6b5c0d74a",
+    "figures/fig5_sobol_and_identifiability.png": "b1da0fae3cabf43a4459e74a4d1a68e8d9655e3d6e2b682e3e3928031cd0b542"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "short_pulses": {
+    "scope": "EXPLORATORY_SECONDS_SCALE_NUMERICAL_CHECK",
+    "status": "PASS",
+    "max_mass_residual_m": 1.6263032587282567e-19,
+    "independent_flux_quadrature": {
+      "4": {
+        "integral_m": -5.539298913756144e-05,
+        "max_difference_from_integrated_state_m": 1.8142257851181884e-12
+      },
+      "8": {
+        "integral_m": -5.539298913756144e-05,
+        "max_difference_from_integrated_state_m": 1.8142257851181884e-12
+      },
+      "order4_vs8_difference_m": 0.0
+    }
+  },
+  "failed_high_dose_refinement": [
+    {
+      "N": 160,
+      "rtol": 1e-09,
+      "max_step_s": 30,
+      "status": "FAILED_DOMAIN",
+      "message": "inverse hydration must be finite and positive",
+      "scenario": "S2 per-pulse1.5MPa half-life60min"
+    },
+    {
+      "N": 320,
+      "rtol": 1e-09,
+      "max_step_s": 30,
+      "status": "FAILED_DOMAIN",
+      "message": "inverse hydration must be finite and positive",
+      "scenario": "S2 per-pulse1.5MPa half-life60min"
+    }
+  ]
+}

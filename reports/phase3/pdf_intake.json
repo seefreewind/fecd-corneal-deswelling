@@ -1,0 +1,56 @@
+{
+  "local_pdfs": [
+    {
+      "file": "papers/cheng2015.pdf",
+      "sha256": "c3d2f14064b1ded92f1271fff8618b66e8e21df8a223124da769d4bd2306f3e1"
+    },
+    {
+      "file": "papers/klyce_russell1979.pdf",
+      "sha256": "19bed07774e6076f47b6bd07d9114e6bb044dd89d12211db19601f95a230e76a"
+    },
+    {
+      "file": "papers/vanone2025.pdf",
+      "sha256": "8c095d9cbb585f47431fe0d65cd87facce1219db96ca74699df26f4e8ed6ef23"
+    },
+    {
+      "file": "papers/leung2011.pdf",
+      "sha256": "ec2e5bb9681bf0f6ecab8cd82196a8632d8511aab7ae2e2eb0cfdd5bf48a2f0f"
+    },
+    {
+      "file": "papers/petsche2012.pdf",
+      "sha256": "00c441c3ef67dedf73122368f4720a7776fce6fab47c8dd21460da5aa06e7b38"
+    }
+  ],
+  "new_clinical_PDFs": [],
+  "missing": [
+    "Wacker2016",
+    "FritzWacker2019",
+    "Zander2021",
+    "Cieplucha2026",
+    "Agrawal2024"
+  ],
+  "MinerU": "No new local clinical PDF; no conversion invoked. Existing core PDFs already parsed.",
+  "evidence": "Registered summary-only metrics; no CSV coordinates generated",
+  "excluded_AppleDouble_metadata": [
+    {
+      "file": "papers/._cheng2015.pdf",
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "file": "papers/._klyce_russell1979.pdf",
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "file": "papers/._vanone2025.pdf",
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "file": "papers/._leung2011.pdf",
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    },
+    {
+      "file": "papers/._petsche2012.pdf",
+      "sha256": "5482e4021e2952c4248d66ded37a2e21383db202fa6b288a981a330dcfaff7cb"
+    }
+  ]
+}

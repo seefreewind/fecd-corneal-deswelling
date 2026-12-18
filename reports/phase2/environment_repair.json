@@ -1,0 +1,7 @@
+{
+  "issue": "External-drive AppleDouble style sidecar parsed as UTF-8 by matplotlib.style; pyplot import failed.",
+  "resolution": "Removed only AppleDouble-magic metadata sidecars within newly installed matplotlib; no actual styles or existing user tools replaced.",
+  "removed_sidecar_count": 841,
+  "matplotlib_cache": "reports/phase2/.mpl_config",
+  "prior_changed": false
+}

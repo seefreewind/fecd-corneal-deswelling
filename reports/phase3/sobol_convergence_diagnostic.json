@@ -1,0 +1,47 @@
+{
+  "primary_estimator": "Prespecified Saltelli first-order; retained unchanged",
+  "primary_difference_matrix": [
+    [
+      0.003523843354749534,
+      0.012012774321023989,
+      0.01712452578414747,
+      0.002794770405746355
+    ],
+    [
+      -0.0015457783040593882,
+      -0.009293591431062842,
+      -0.0025556217522674785,
+      0.003429245725807495
+    ],
+    [
+      0.002798646489327483,
+      0.003999547667083332,
+      0.010472430128914162,
+      0.004172245614468585
+    ]
+  ],
+  "worst_parameter": "gP",
+  "worst_output": "thinning4h",
+  "secondary_Jansen_first_order_max_change": 0.02155791256283962,
+  "secondary_Jansen_difference_matrix": [
+    [
+      -0.005777834397917125,
+      0.004023754796856016,
+      0.0016623138890154987,
+      -0.00034890608900250975
+    ],
+    [
+      -0.009122114244509413,
+      -0.01861697677692631,
+      -0.02155791256283962,
+      -0.002651147465064674
+    ],
+    [
+      -0.0054288390096715045,
+      -0.004995514839338952,
+      -0.006123219611780917,
+      0.0003708015086551497
+    ]
+  ],
+  "interpretation": "Secondary estimator diagnostic only, not substituted to turn the prespecified convergence failure into a pass. More N or independently predeclared estimator/precision validation requires review."
+}

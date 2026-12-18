@@ -1,0 +1,16 @@
+{
+  "mode": "ARCHIVE_ONLY_NO_PDE_RERUN",
+  "pytest": {
+    "passed": 19,
+    "skipped": 26
+  },
+  "ruff": "PASS",
+  "frozen_prior_sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511",
+  "figure_source_closure": "PASS",
+  "corrected_sobol": {
+    "N": 512,
+    "repeats": 8,
+    "archived_PDE_evaluations": 20480
+  },
+  "note": "Absolute environment executable paths in immutable historical JSON are provenance only; no credentials are included."
+}

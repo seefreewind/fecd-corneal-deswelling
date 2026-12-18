@@ -1,0 +1,517 @@
+[
+  {
+    "n": 1,
+    "stem": "table1_model_priors_and_provenance",
+    "caption": "Frozen effective reference and source qualifications.",
+    "note": "B denotes hydraulic mobility k/μ. Complete species qualifications and retained unit discrepancies are provided in Supplementary Material, Section S1.",
+    "parts": [
+      {
+        "name": "",
+        "headers": [
+          "Parameter",
+          "Symbol",
+          "Active value (SI)",
+          "Primary source",
+          "Qualification"
+        ],
+        "rows": [
+          [
+            "Dry stromal thickness",
+            "Hdry",
+            "78 × 10⁻⁶ m",
+            "Leung et al. (2011), Table 4",
+            "Dry-mass geometry"
+          ],
+          [
+            "Fixed nonstromal thickness",
+            "Hns",
+            "51.5 × 10⁻⁶ m",
+            "Leung et al. (2011), Table 4",
+            "Approved fixed-layer reduction"
+          ],
+          [
+            "Dry mass per area",
+            "M",
+            "0.11622 kg m⁻²",
+            "Leung et al. (2011), Tables 3–4",
+            "1490 × 78 × 10⁻⁶"
+          ],
+          [
+            "Water density",
+            "ρw",
+            "994 kg m⁻³",
+            "Standard water table, 35 °C",
+            "Rounded standard value"
+          ],
+          [
+            "Solid density",
+            "ρs",
+            "1490 kg m⁻³",
+            "Leung et al. (2011), Table 4",
+            "Source solid density"
+          ],
+          [
+            "Water viscosity",
+            "μ",
+            "7.19 × 10⁻⁴ Pa s",
+            "Standard water table, 35 °C",
+            "B = k/μ; not k"
+          ],
+          [
+            "Temperature",
+            "T",
+            "308.15 K (35 °C)",
+            "Leung et al. (2011), Section 3.4",
+            "Physiological reference"
+          ],
+          [
+            "Gas constant",
+            "R",
+            "8.314462618 J mol⁻¹ K⁻¹",
+            "SI molar gas constant",
+            "Universal standard"
+          ],
+          [
+            "Swelling amplitude",
+            "γ",
+            "2.41 × 10⁵ Pa",
+            "Klyce and Russell (1979), p. 115",
+            "Active corrected value; literal Leung 2.41 × 10⁶ Pa retained in provenance"
+          ],
+          [
+            "Swelling exponent",
+            "b",
+            "1 (kg/kg)⁻¹",
+            "Leung et al. (2011), Table 4",
+            "Native exponential Π = γ exp(−bw)"
+          ],
+          [
+            "Hydraulic mobility",
+            "B(w)",
+            "8.63 × 10⁻¹⁸ w⁴ m² Pa⁻¹ s⁻¹",
+            "Leung et al. (2011); Klyce and Russell (1979)",
+            "1 cm⁴/(dyn s) = 10⁻³ m²/(Pa s)"
+          ],
+          [
+            "Epithelial permeability",
+            "Le",
+            "6.1 × 10⁻¹³ m Pa⁻¹ s⁻¹",
+            "Leung et al. (2011), Table 4",
+            "Whole-layer effective membrane"
+          ],
+          [
+            "Endothelial permeability",
+            "Ln",
+            "4.2 × 10⁻¹² m Pa⁻¹ s⁻¹",
+            "Leung et al. (2011), Table 4",
+            "Constituent coefficients include rabbit provenance"
+          ],
+          [
+            "Epithelial reflection",
+            "σe",
+            "0.79",
+            "Leung et al. (2011), Table 4",
+            "Na⁺ and Cl⁻ values agree"
+          ],
+          [
+            "Healthy effective pump",
+            "Jhealthy",
+            "3.333333 × 10⁻⁸ m s⁻¹",
+            "Leung et al. (2011), text",
+            "12 μL cm⁻² h⁻¹; effective closure"
+          ],
+          [
+            "Aqueous pressure",
+            "pA",
+            "2670 Pa",
+            "Leung et al. (2011), Table 4",
+            "Atmospheric gauge"
+          ],
+          [
+            "Tear pressure",
+            "pT",
+            "0 Pa",
+            "Frozen gauge convention",
+            "Atmospheric gauge"
+          ],
+          [
+            "Open tear osmolarity",
+            "CT",
+            "308 mol m⁻³ (308 mOsm L⁻¹)",
+            "Leung et al. (2011), Table 4",
+            "Closed value: 300 mol m⁻³"
+          ],
+          [
+            "Aqueous osmolarity",
+            "CA",
+            "300 mol m⁻³ (300 mOsm L⁻¹)",
+            "Leung et al. (2011), Table 4",
+            "Open difference: 8 mol m⁻³"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "stem": "table2_regime_thresholds_and_heterogeneity",
+    "caption": "Conditional control thresholds and exponent heterogeneity.",
+    "note": "Conditional roots depend on pump and amplitude multipliers. Posterior share integrates the last two-thirds of dry coordinate; reference rules and full roots are in Supplementary Material, Section S3.",
+    "parts": [
+      {
+        "name": "Part A: Conditional control and pressure thresholds",
+        "headers": [
+          "Quantity",
+          "Metric",
+          "Value",
+          "Reference",
+          "Qualification"
+        ],
+        "rows": [
+          [
+            "Open reference",
+            "D1",
+            "2.171",
+            "Healthy H0-Open",
+            "Geometric competition"
+          ],
+          [
+            "Conditional crossover η = 0.35",
+            "Median D1",
+            "2.225",
+            "Conditional root set",
+            "Not a universal boundary"
+          ],
+          [
+            "Conditional crossover η = 0.5",
+            "Median D1",
+            "4.480",
+            "Conditional root set",
+            "Not a universal boundary"
+          ],
+          [
+            "Conditional crossover η = 0.65",
+            "Median D1",
+            "8.559",
+            "Conditional root set",
+            "Not a universal boundary"
+          ],
+          [
+            "Morning pressure threshold",
+            "gP*",
+            "0.317",
+            "M1, fixed open drive",
+            "Ψmorning = 0"
+          ],
+          [
+            "Calibration agreement",
+            "Matched classifications",
+            "83/90",
+            "Same calibration map",
+            "In-sample agreement"
+          ]
+        ]
+      },
+      {
+        "name": "Part B: Stiffness-exponent contrast (ρb scan)",
+        "headers": [
+          "ρb",
+          "Hmax (μm)",
+          "8-h gain (μm)",
+          "4-h loss (μm)",
+          "Posterior share (%)"
+        ],
+        "rows": [
+          [
+            "1.0",
+            "596.67",
+            "59.08",
+            "55.60",
+            "58.4"
+          ],
+          [
+            "1.5",
+            "598.58",
+            "59.02",
+            "55.34",
+            "67.7"
+          ],
+          [
+            "2.0",
+            "602.72",
+            "61.45",
+            "56.91",
+            "73.5"
+          ],
+          [
+            "3.0",
+            "613.04",
+            "68.54",
+            "61.25",
+            "80.5"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "stem": "table3_clinical_alignment_and_confounding",
+    "caption": "Summary alignment, hypoxic recovery, and synthetic counterfactuals.",
+    "note": "PRPH ranges reflect lactate-clearance sensitivity, not confidence intervals. The hypoxic anchor is two-hour induction and 9% healthy swelling. Nonrandom matched observations and synthetic counterfactuals remain distinct; see Supplementary Material, Sections S4–S5.",
+    "parts": [
+      {
+        "name": "Part A: 2019 diurnal feasible set",
+        "headers": [
+          "Scenario",
+          "Count",
+          "Constraint / metric",
+          "Value",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Screened scenarios",
+            "512",
+            "Morning Hmax",
+            "560–700 μm",
+            "Assumed thickness screen"
+          ],
+          [
+            "Feasible set",
+            "356",
+            "4-h thinning",
+            "31–58 μm",
+            "Summary prediction interval"
+          ],
+          [
+            "Endothelial",
+            "140",
+            "Feasible share",
+            "39.3%",
+            "Prior-space fraction"
+          ],
+          [
+            "Mixed",
+            "128",
+            "Feasible share",
+            "36.0%",
+            "Prior-space fraction"
+          ],
+          [
+            "Stromal",
+            "88",
+            "Feasible share",
+            "24.7%",
+            "Prior-space fraction"
+          ]
+        ]
+      },
+      {
+        "name": "Part B: 2016 hypoxic PRPH sensitivity",
+        "headers": [
+          "Mechanism",
+          "PRPH (%/h)",
+          "τlac (h)",
+          "gP",
+          "gk"
+        ],
+        "rows": [
+          [
+            "Healthy",
+            "48.65–59.48",
+            "0.5–1.5",
+            "1.0",
+            "1.0"
+          ],
+          [
+            "M1",
+            "40.73–49.66",
+            "0.5–1.5",
+            "0.6",
+            "1.0"
+          ],
+          [
+            "M3",
+            "35.02–40.98",
+            "0.5–1.5",
+            "0.6",
+            "0.3"
+          ],
+          [
+            "M3, ρb = 2",
+            "34.99",
+            "1.0",
+            "0.6",
+            "0.3"
+          ],
+          [
+            "M3, ρk = 0.5",
+            "39.69",
+            "1.0",
+            "0.6",
+            "0.3"
+          ]
+        ]
+      },
+      {
+        "name": "Part C: Hyperosmotic timing and counterfactuals",
+        "headers": [
+          "Scenario",
+          "Metric",
+          "Value",
+          "Unit",
+          "Interpretation"
+        ],
+        "rows": [
+          [
+            "Same-eye S0",
+            "Loss60",
+            "8.225",
+            "μm",
+            "Synthetic untreated"
+          ],
+          [
+            "Same-eye S1",
+            "Loss60",
+            "11.315",
+            "μm",
+            "Source-timed 0/30 min"
+          ],
+          [
+            "Same-eye S2",
+            "Loss60",
+            "15.567",
+            "μm",
+            "Source-timed 0/5/10/15/20 min"
+          ],
+          [
+            "Separate baseline-only contrast",
+            "Natural loss difference",
+            "0.055",
+            "μm",
+            "Not a clinical causal adjustment"
+          ],
+          [
+            "single0",
+            "Extra60 / AUC",
+            "9.759 / 25.241",
+            "μm / μm h",
+            "Equal total input, assumed exposure"
+          ],
+          [
+            "single10",
+            "Extra60 / AUC",
+            "10.674 / 24.564",
+            "μm / μm h",
+            "Equal total input, assumed exposure"
+          ],
+          [
+            "five",
+            "Extra60 / AUC",
+            "10.803 / 24.793",
+            "μm / μm h",
+            "Equal total input, assumed exposure"
+          ],
+          [
+            "Matched observations",
+            "Treated / untreated",
+            "13 / 7",
+            "μm",
+            "Nonrandom; no causal attribution"
+          ],
+          [
+            "S1/S2 corridor",
+            "S1 < 3; S2 ≥ 5",
+            "5/80",
+            "cases",
+            "All within 68/80 conservative screen"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "stem": "table4_sobol_and_identifiability_summary",
+    "caption": "Global sensitivity and local information summaries.",
+    "note": "Convergence metrics (first / total order): nested mean Δ = 0.013365 / 0.003673; maximum 95% t7 half-width = 0.008231 / 0.003896; single-repeat maximum Δ = 0.049688 / 0.028018. FIM uses log parameters; CRLB SD is transformed to raw gk units. Complete intervals and covariance assumptions are in Supplementary Material, Sections S6–S7.",
+    "parts": [
+      {
+        "name": "Part A: Global Sobol total-order sensitivity (N = 512, 8 replicates)",
+        "headers": [
+          "Outcome",
+          "gP (STi)",
+          "gk (STi)",
+          "gA (STi)"
+        ],
+        "rows": [
+          [
+            "Morning Hmax",
+            "0.573",
+            "0.020",
+            "0.419"
+          ],
+          [
+            "8-h gain",
+            "0.656",
+            "0.401",
+            "0.038"
+          ],
+          [
+            "4-h loss",
+            "0.591",
+            "0.531",
+            "0.085"
+          ],
+          [
+            "Extra60",
+            "0.289",
+            "0.732",
+            "0.087"
+          ]
+        ]
+      },
+      {
+        "name": "Part B: Local identifiability at mixed-reference point",
+        "headers": [
+          "Unknowns",
+          "Metric",
+          "Design A",
+          "Design B",
+          "Design B+C"
+        ],
+        "rows": [
+          [
+            "3",
+            "log10 κ(FIM)",
+            "7.231",
+            "3.749",
+            "3.747"
+          ],
+          [
+            "3",
+            "CRLB SD(gk)",
+            "20.301",
+            "0.356",
+            "0.356"
+          ],
+          [
+            "4",
+            "log10 κ(FIM)",
+            "7.283",
+            "3.834",
+            "3.822"
+          ],
+          [
+            "4",
+            "CRLB SD(gk)",
+            "20.978",
+            "0.362",
+            "0.360"
+          ]
+        ]
+      }
+    ]
+  }
+]

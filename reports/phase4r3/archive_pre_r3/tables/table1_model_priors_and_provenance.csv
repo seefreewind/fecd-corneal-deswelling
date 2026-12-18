@@ -1,0 +1,62 @@
+Parameter,Value,Unit,Locator,Source
+dry_mass_area,0.11622,kg/m^2,Table 3 + Table 4; A3/A4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+rho_s,1490.0,kg/m^3,"PDF p4 / printed p474, Table 4","Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+rho_w,994.0,kg/m^3,35 degC row,SDSU Table A-1 Properties of water in SI units; https://apo.sdsu.edu/open_channel_hydraulics_appendix.php
+mu,0.000719,Pa s,35 degC row,SDSU Table A-1 Properties of water in SI units; https://apo.sdsu.edu/open_channel_hydraulics_appendix.php
+a_ant,241000.0,Pa,"Parameterization, PDFp9/printed115",Klyce & Russell1979 PDFp9/printed115; user Gate0R3 approval
+a_ant.audit_original_leung,2410000.0,Pa,Table 4; Appendix A7 PDF p16,RECORDED_UNIT_DISCREPANCY_10X
+a_ant.conversion,2.41e6 * 0.1,Pa,"Parameterization, PDFp9/printed115",Human-approved gamma selection; no fitting
+a_post,241000.0,Pa,"Parameterization, PDFp9/printed115",Klyce & Russell1979 PDFp9/printed115; user Gate0R3 approval
+a_post.audit_original_leung,2410000.0,Pa,Table 4; Appendix A7 PDF p16,RECORDED_UNIT_DISCREPANCY_10X
+a_post.conversion,2.41e6 * 0.1,Pa,"Parameterization, PDFp9/printed115",Human-approved gamma selection; no fitting
+n,,1,,Hatami-Marbini / Dohlman swelling laws: primary coefficient tables and species not yet verified
+w_ref,3.45,kg/kg,Appendix A2 PDF p16; Table 3 footnote,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+m,4.0,1,Table 3 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+k_ant,8.790550361960628e-19,m^2,Table 3 + standard water viscosity at source temperature,Corrected B(w) with standard35C viscosity; Gate0R3
+k_post,8.790550361960628e-19,m^2,Table 3 + standard water viscosity at source temperature,Corrected B(w) with standard35C viscosity; Gate0R3
+lp_epi,6.1e-13,m/(Pa s),Table 2 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+lp_endo,4.2e-12,m/(Pa s),Table 2 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+sigma_epi,0.79,1,Table 2 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+sigma_endo,0.0,1,"Table 2, Eq4",User Gate0R3 approved effective closure
+pump,3.3333333333333334e-08,m/s,section4.9 PDFp12/printed482,Leung section4.9 PDFp12/printed482; user Gate0R3 effective closure
+p_load,2670.0,Pa,Appendix A7 PDF p16,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+p_tear,0.0,Pa,Table 1 + Appendix A2,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+p_aqueous,2670.0,Pa,Table 1 + Appendix A2,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+pi_tear,20496.813246271366,Pa,,User Gate0R3 closure; Leung scenario308vs300 mOsM
+pi_aqueous,0.0,Pa,,User Gate0R3 closure; Leung scenario308vs300 mOsM
+lambda_clear,,1/s,,Agrawal et al. 2024; https://doi.org/10.1016/j.mjafi.2022.06.014
+nonstromal_thickness,5.15e-05,m,Table 3 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+anterior_posterior_stiffness_ratio,,1,,Hatami-Marbini / Dohlman swelling laws: primary coefficient tables and species not yet verified
+anterior_posterior_swelling_ratio,,1,,Hatami-Marbini / Dohlman swelling laws: primary coefficient tables and species not yet verified
+anterior_posterior_permeability_ratio,,1,,Hatami-Marbini / Dohlman swelling laws: primary coefficient tables and species not yet verified
+initial_hydration,,kg/kg,,"Fatt & Goldstick 1965 (bibliographic details pending); Klyce & Russell 1979, https://doi.org/10.1113/jphysiol.1979.sp012841; Leung et al. 2011, https://doi.org/10.1016/j.preteyeres.2011.07.001"
+initial_stromal_thickness,,m,,"Fatt & Goldstick 1965 (bibliographic details pending); Klyce & Russell 1979, https://doi.org/10.1113/jphysiol.1979.sp012841; Leung et al. 2011, https://doi.org/10.1016/j.preteyeres.2011.07.001"
+healthy_total_thickness_gate,"[500, 580]",um,,User Gate 0 specification
+R,8.31446261815324,J/(mol K),SI definition,https://physics.nist.gov/cgi-bin/cuu/Value?r=
+T,308.15,K,SI definition,SI Celsius definition; https://www.bipm.org/en/publications/si-brochure
+b,1.0,1,Appendix A7 PDF p16,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+dry_stromal_thickness,7.8e-05,m,"PDF p4, Table 3","Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+mobility_coefficient,8.63e-18,m^2/(Pa s),Table 3 PDF p4,Leung Table3 (not Table4); Klyce parameterization and Darcy dimensional analysis; user Gate0R3 approval
+mobility_coefficient.audit_original,8.63e-14,m^2/(Pa s),Table 3 PDF p4,"Historical unit interpretation; inactive, retained for audit"
+mobility_coefficient.conversion,8.63e-15 * (1e-8 / 1e-5) = 8.63e-18,m^2/(Pa s),Table 3 PDF p4,DIMENSIONAL_CORRECTION_APPROVED: B must have dimensions L4/(force*time)
+active_bicarbonate_flux_source_axis,-9.4e-06,mol/(m^2 s),Table 2 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+active_chloride_flux_source_axis,1.6e-07,mol/(m^2 s),Table 2 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+aqueous_osmolarity,300.0,mol/m^3,Table 1 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+tear_open_osmolarity,308.0,mol/m^3,Appendix A11 and section 4.10; Table 1 header ambiguous,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+sigma_epi_cl,0.79,1,Table 2 PDF p4,"Leung, Bonanno & Radke 2011; DOI 10.1016/j.preteyeres.2011.07.001"
+hydraulic_law.kind,native_mobility,native SI/source units,immutable registry,data/parameters_prior.json
+hydraulic_law.equation,B(w)=8.63e-18*w^4 [m^2/(Pa s)],native SI/source units,immutable registry,data/parameters_prior.json
+hydraulic_law.source,Leung Table3,native SI/source units,immutable registry,data/parameters_prior.json
+hydraulic_law.audit_status,DIMENSIONAL_CORRECTION_APPROVED_1E4,native SI/source units,immutable registry,data/parameters_prior.json
+swelling_law.family,exponential,native SI/source units,immutable registry,data/parameters_prior.json
+swelling_law.A_key,a_ant,native SI/source units,immutable registry,data/parameters_prior.json
+swelling_law.b_key,b,native SI/source units,immutable registry,data/parameters_prior.json
+swelling_law.native_equation,Pi=gamma*exp(-w),native SI/source units,immutable registry,data/parameters_prior.json
+swelling_law.source,Leung Appendix A7; Table4,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.status,CONFIRMED_FROM_LOCAL_PDF,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.selection,constant_IOP_minus_swelling,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.p_load_Pa,2670.0,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.pA_Pa,2670.0,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.pT_Pa,0.0,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.source,Leung A7/A2; Klyce eq2f,native SI/source units,immutable registry,data/parameters_prior.json
+pressure_convention.note,constant IOP reference; no assumed linear normal stress,native SI/source units,immutable registry,data/parameters_prior.json

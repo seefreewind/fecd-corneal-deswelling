@@ -1,0 +1,33 @@
+{
+  "scope": "AUTHORIZED_BOUNDARY_SENSITIVITY_NOT_REPLACEMENT_OF_8mOsm_BASELINE",
+  "rows": [
+    {
+      "delta_C_open_mOsm": 2.0,
+      "Psi_zero_pump_Pa": 1549.5040804732816,
+      "Psi_healthy_pump_Pa": -4926.616079403168,
+      "persistent_all_open_gP_star": 0.21213423775905063,
+      "status": "BRACKETED"
+    },
+    {
+      "delta_C_open_mOsm": 4.0,
+      "Psi_zero_pump_Pa": 733.5914571769887,
+      "Psi_healthy_pump_Pa": -6089.198046464814,
+      "persistent_all_open_gP_star": 0.0931317943323275,
+      "status": "BRACKETED"
+    },
+    {
+      "delta_C_open_mOsm": 6.0,
+      "Psi_zero_pump_Pa": -178.13529707995392,
+      "Psi_healthy_pump_Pa": -7349.483327032673,
+      "persistent_all_open_gP_star": null,
+      "status": "NO_ROOT_0_TO_1"
+    },
+    {
+      "delta_C_open_mOsm": 8.0,
+      "Psi_zero_pump_Pa": -1186.3369328231922,
+      "Psi_healthy_pump_Pa": -8711.819755339939,
+      "persistent_all_open_gP_star": null,
+      "status": "NO_ROOT_0_TO_1"
+    }
+  ]
+}

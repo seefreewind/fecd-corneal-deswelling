@@ -1,0 +1,282 @@
+{
+  "matching_cases": [
+    {
+      "H_max_m": 0.0005901163631695703,
+      "overnight8h_m": 5.875013836885597e-05,
+      "thinning4h_m": 5.527747766114334e-05,
+      "delta_w_morning": -0.7462666998492264,
+      "posterior_night_fraction": 0.5834562608854175,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 2.9034994169353876e-06,
+          "extra120_m": 1.4944435266618997e-06,
+          "extra240_m": 3.5446638766518587e-07,
+          "extra_peak_m": 3.5586882905209007e-06,
+          "extra_peak_time_s": 2160.0,
+          "rebound_60to240_m": 2.5490330292702017e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.3552527156068805e-19,
+          "wmin_surface": 3.762704778075224,
+          "B_ratio": 0.5220799840423606,
+          "I_osm_60": 0.007744674548572189
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 7.832810971397067e-06,
+          "extra120_m": 4.041843263953007e-06,
+          "extra240_m": 9.535823712375404e-07,
+          "extra_peak_m": 8.239646619668238e-06,
+          "extra_peak_time_s": 3240.0,
+          "rebound_60to240_m": 6.8792286001595265e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.2197274440461925e-19,
+          "wmin_surface": 3.7572740348779536,
+          "B_ratio": 0.5190724135707501,
+          "I_osm_60": 0.019360740754738013
+        }
+      },
+      "inputs": {
+        "alpha": 1.0,
+        "amp": 50000.0,
+        "half": 1.0,
+        "schemes": [
+          "S1",
+          "S2"
+        ]
+      }
+    },
+    {
+      "H_max_m": 0.0005901163631695703,
+      "overnight8h_m": 5.875013836885597e-05,
+      "thinning4h_m": 5.527747766114334e-05,
+      "delta_w_morning": -0.7462666998492264,
+      "posterior_night_fraction": 0.5834562608854175,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 2.8837775685188697e-06,
+          "extra120_m": 1.4839092949282384e-06,
+          "extra240_m": 3.5197417209032345e-07,
+          "extra_peak_m": 3.622617579727267e-06,
+          "extra_peak_time_s": 1980.0,
+          "rebound_60to240_m": 2.5318033964285462e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 2.0328790734103208e-19,
+          "wmin_surface": 3.7627273660403313,
+          "B_ratio": 0.5220925205886466,
+          "I_osm_60": 0.007744674552178584
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 7.782780778796882e-06,
+          "extra120_m": 4.011881548457983e-06,
+          "extra240_m": 9.465712266492482e-07,
+          "extra_peak_m": 8.411171494387753e-06,
+          "extra_peak_time_s": 3060.0,
+          "rebound_60to240_m": 6.836209552147634e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 2.439454888092385e-19,
+          "wmin_surface": 3.757337595290182,
+          "B_ratio": 0.5191075382845377,
+          "I_osm_60": 0.01936168614963716
+        }
+      },
+      "inputs": {
+        "alpha": 1.0,
+        "amp": 100000.0,
+        "half": 0.5,
+        "schemes": [
+          "S1",
+          "S2"
+        ]
+      }
+    },
+    {
+      "H_max_m": 0.0005862250185587482,
+      "overnight8h_m": 3.519656826740463e-05,
+      "thinning4h_m": 3.1605625554551064e-05,
+      "delta_w_morning": -0.7219806785818377,
+      "posterior_night_fraction": 0.5846075215809367,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 2.3543654702856383e-06,
+          "extra120_m": 1.3630817171546294e-06,
+          "extra240_m": 4.317698251254769e-07,
+          "extra_peak_m": 2.819772222853955e-06,
+          "extra_peak_time_s": 1980.0,
+          "rebound_60to240_m": 1.9225956451601614e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.5246593050577406e-19,
+          "wmin_surface": 3.99731842710263,
+          "B_ratio": 0.6927396328347418,
+          "I_osm_60": 0.005850776048130689
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 6.297759300098651e-06,
+          "extra120_m": 3.664889890483145e-06,
+          "extra240_m": 1.1561442487903082e-06,
+          "extra_peak_m": 6.686998300113253e-06,
+          "extra_peak_time_s": 3060.0,
+          "rebound_60to240_m": 5.1416150513083425e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.4568966692773966e-19,
+          "wmin_surface": 3.9904771914320865,
+          "B_ratio": 0.6880094191571323,
+          "I_osm_60": 0.014626939945959998
+        }
+      },
+      "inputs": {
+        "alpha": 0.5,
+        "amp": 150000.0,
+        "half": 0.5,
+        "schemes": [
+          "S1",
+          "S2"
+        ]
+      }
+    },
+    {
+      "H_max_m": 0.0005840722635684,
+      "overnight8h_m": 1.941326183780884e-05,
+      "thinning4h_m": 1.6858557708385462e-05,
+      "delta_w_morning": -0.7081102734645097,
+      "posterior_night_fraction": 0.5852163525750637,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 2.4603978311870745e-06,
+          "extra120_m": 1.5010965138532225e-06,
+          "extra240_m": 5.418073621435643e-07,
+          "extra_peak_m": 2.8413220382995192e-06,
+          "extra_peak_time_s": 2160.0,
+          "rebound_60to240_m": 1.91859046904351e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.2536087619363645e-19,
+          "wmin_surface": 4.1473337909940895,
+          "B_ratio": 0.8215161338621146,
+          "I_osm_60": 0.005874425957710626
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 6.544227681574261e-06,
+          "extra120_m": 4.01986249656686e-06,
+          "extra240_m": 1.4449894219101473e-06,
+          "extra_peak_m": 6.772581854458219e-06,
+          "extra_peak_time_s": 3240.0,
+          "rebound_60to240_m": 5.099238259664114e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.9989977555201488e-19,
+          "wmin_surface": 4.132622107244612,
+          "B_ratio": 0.8099214753341335,
+          "I_osm_60": 0.014685347632988257
+        }
+      },
+      "inputs": {
+        "alpha": 0.25,
+        "amp": 150000.0,
+        "half": 1.0,
+        "schemes": [
+          "S1",
+          "S2"
+        ]
+      }
+    },
+    {
+      "H_max_m": 0.0005827350416012923,
+      "overnight8h_m": 8.256076142035382e-06,
+      "thinning4h_m": 6.999660148067116e-06,
+      "delta_w_morning": -0.6992490831182643,
+      "posterior_night_fraction": 0.5855570677564016,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 2.03336239348699e-06,
+          "extra120_m": 1.2789421368125317e-06,
+          "extra240_m": 4.968170704965514e-07,
+          "extra_peak_m": 2.2553277304336638e-06,
+          "extra_peak_time_s": 2520.0,
+          "rebound_60to240_m": 1.5365453229904385e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.3213713977167085e-19,
+          "wmin_surface": 4.250675646255337,
+          "B_ratio": 0.9198467729298024,
+          "I_osm_60": 0.004711298534903246
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 5.363675787659972e-06,
+          "extra120_m": 3.4199281881268926e-06,
+          "extra240_m": 1.3241439400991277e-06,
+          "extra_peak_m": 5.4225415254844376e-06,
+          "extra_peak_time_s": 3420.0,
+          "rebound_60to240_m": 4.039531847560844e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.6093625997831706e-19,
+          "wmin_surface": 4.205290382604221,
+          "B_ratio": 0.8811859861247543,
+          "I_osm_60": 0.011741034238511583
+        }
+      },
+      "inputs": {
+        "alpha": 0.1,
+        "amp": 150000.0,
+        "half": 2.0,
+        "schemes": [
+          "S1",
+          "S2"
+        ]
+      }
+    },
+    {
+      "H_max_m": 0.0005827350416012923,
+      "overnight8h_m": 8.256076142035382e-06,
+      "thinning4h_m": 6.999660148067116e-06,
+      "delta_w_morning": -0.6992490831182643,
+      "posterior_night_fraction": 0.5855570677564016,
+      "treatments": {
+        "S1": {
+          "status": "PASS",
+          "extra60_m": 2.7101040588815807e-06,
+          "extra120_m": 1.7034725891909054e-06,
+          "extra240_m": 6.612950006081421e-07,
+          "extra_peak_m": 3.006636731444864e-06,
+          "extra_peak_time_s": 2520.0,
+          "rebound_60to240_m": 2.0488090582734386e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.7533582008164017e-19,
+          "wmin_surface": 4.236048544234644,
+          "B_ratio": 0.9072507491529878,
+          "I_osm_60": 0.006281731379870993
+        },
+        "S2": {
+          "status": "PASS",
+          "extra60_m": 7.147415338831461e-06,
+          "extra120_m": 4.549421012360242e-06,
+          "extra240_m": 1.758401299400427e-06,
+          "extra_peak_m": 7.226423714776849e-06,
+          "extra_peak_time_s": 3420.0,
+          "rebound_60to240_m": 5.389014039431034e-06,
+          "overshoot_above_control": false,
+          "max_mass_residual_m": 1.9820570965750628e-19,
+          "wmin_surface": 4.17476069769403,
+          "B_ratio": 0.8558742630707299,
+          "I_osm_60": 0.01565471231801544
+        }
+      },
+      "inputs": {
+        "alpha": 0.1,
+        "amp": 200000.0,
+        "half": 2.0,
+        "schemes": [
+          "S1",
+          "S2"
+        ]
+      }
+    }
+  ],
+  "failed_cases": [],
+  "total": 80
+}

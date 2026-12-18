@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    20261217,
+    20261218,
+    20261219,
+    20261220,
+    20261221,
+    20261222,
+    20261223,
+    20261224
+  ],
+  "N": [
+    512,
+    1024
+  ],
+  "stop": "both nested mean max changes<.015; CI halfwidth separately reported, no unspecified precision cutoff invented",
+  "protocol_minutes": [
+    0,
+    5,
+    10,
+    15,
+    20
+  ],
+  "historical_N256_and_concept_results_retained": true
+}

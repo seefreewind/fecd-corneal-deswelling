@@ -1,0 +1,96 @@
+{
+  "gate": "Phase3/Gate3",
+  "fixed_prior_sha256": "a3f1e01690414c25a305c31468c01870c6b3ab037b303dcef307229f31a2b511",
+  "cohort_design": {
+    "sampler": "LatinHypercube",
+    "seed": 20261225,
+    "N": 512,
+    "gP": [
+      0.25,
+      0.9
+    ],
+    "gk_loguniform": [
+      0.1,
+      2
+    ],
+    "open_drive_mOsm": [
+      3,
+      8
+    ],
+    "rho_b": [
+      1,
+      2,
+      3
+    ],
+    "screen_Hmax_um": [
+      560,
+      700
+    ],
+    "summary_prediction_interval_thinning4_um": [
+      31,
+      58
+    ]
+  },
+  "protocol_evidence": "Clinical PDFs absent; exact administration minutes unverified",
+  "concept_S1_min": [
+    0,
+    30
+  ],
+  "concept_S2_min": [
+    0,
+    12,
+    24,
+    36,
+    48
+  ],
+  "dose_same_eye_Pa": 50000,
+  "dose_half_life_min": 1,
+  "hypoxia": {
+    "tag": "CALIBRATED_HYPOXIC_LOAD_ANCHOR",
+    "induction_h": 1,
+    "induction_time_evidence": "SYNTHETIC_ASSUMPTION_NOT_VERIFIED_LENS_PROTOCOL",
+    "healthy_swelling_anchor": 0.07,
+    "clearance_tau_h": [
+      0.5,
+      1,
+      1.5
+    ],
+    "uniform_load": true,
+    "source": "A/tau during induction, zero after removal",
+    "PRPH_fit": "OLS log positive simulated excess0\u20134h relative own open baseline; no clinical data"
+  },
+  "sobol": {
+    "N_pairs": 256,
+    "seeds": [
+      20261217,
+      20261218,
+      20261219,
+      20261220,
+      20261221,
+      20261222,
+      20261223,
+      20261224
+    ],
+    "reused_sealed_repeats": 4,
+    "new_repeats": 4,
+    "CI": "t7 over independent scramble means, not distribution-free rigorous coverage",
+    "target_nested_mean_change": 0.015
+  },
+  "Phase4_authorized": false,
+  "constructed_counterfactual": {
+    "tag": "CONSTRUCTED_BASELINE_SCENARIO_NOT_COHORT_FIT",
+    "baseline_target_um": [
+      615,
+      626
+    ],
+    "gk": 1,
+    "rho_b": 2,
+    "open_drive_candidates_mOsm": [
+      1.5,
+      2,
+      2.3,
+      2.5
+    ],
+    "interpretation": "Counterfactual initial-state construction with frozen priors; no patient parameter estimation"
+  }
+}

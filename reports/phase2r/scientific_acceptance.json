@@ -1,0 +1,5 @@
+{
+  "sobol_nested_lt_002": true,
+  "envelope_zero_failures": true,
+  "b_posterior_monotonic": true
+}
